@@ -1,0 +1,183 @@
+/* =========================================================
+   Alt sayfalar: rotalar ve hakkımızda
+   ========================================================= */
+
+/* ---------- Sayfa başlığı (görselli) ---------- */
+.phero {
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: clamp(30rem, 72vh, 46rem);
+  display: grid; align-items: end;
+  padding-top: var(--header-h);
+  color: var(--kopuk);
+  background: var(--gece);
+}
+.phero__img, .phero__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.phero__shade { position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgb(6 18 31 / 0.88) 0%, rgb(6 18 31 / 0.6) 50%, rgb(6 18 31 / 0.2) 100%); }
+.phero__content { padding-block: var(--space-8) clamp(3rem, 2rem + 4vw, 6rem); }
+.phero__title {
+  max-width: 17ch;
+  font-family: var(--font-display);
+  font-size: var(--fs-display);
+  font-weight: var(--fw-display);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-display);
+  text-shadow: 0 2px 30px rgb(6 18 31 / 0.35);
+}
+.phero__lead { margin-top: var(--space-5); max-width: 38em; font-size: var(--fs-lead); line-height: 1.55; color: rgb(246 243 238 / 0.88); }
+
+/* ---------- Ortak liste ---------- */
+.dot-list { display: grid; gap: var(--space-3); }
+.dot-list li { position: relative; padding-left: 1.25rem; }
+.dot-list li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; border-radius: 50%; background: var(--turkuaz); }
+.dot-list--no li::before { background: var(--bakir); }
+
+/* ================= Rotalar ================= */
+.routes-page { padding-top: clamp(2.5rem, 1.5rem + 3vw, 4.5rem); }
+.chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-bottom: clamp(2rem, 1.5rem + 2vw, 3.5rem); }
+.chip {
+  min-height: 2.75rem; padding: 0.55rem 1.15rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--cizgi-acik);
+  font-size: 0.9rem; font-weight: 600;
+  transition: background-color var(--dur-fast) var(--ease-soft), color var(--dur-fast) var(--ease-soft), border-color var(--dur-fast) var(--ease-soft);
+}
+.chip:hover { border-color: var(--lacivert); }
+.chip[aria-pressed="true"] { background: var(--lacivert); border-color: var(--lacivert); color: var(--kopuk); }
+.note-box {
+  margin-top: clamp(3rem, 2rem + 3vw, 5rem);
+  padding: clamp(1.5rem, 1rem + 2vw, 3rem);
+  border-radius: var(--radius-l);
+  background: var(--kum);
+}
+.note-box__title { font-family: var(--font-display); font-size: var(--fs-h3); font-weight: var(--fw-display); margin-bottom: var(--space-5); }
+.note-box__list { display: grid; gap: var(--space-3); max-width: 52em; }
+.note-box__list li { position: relative; padding-left: 1.25rem; }
+.note-box__list li::before { content: ""; position: absolute; left: 0; top: 0.7em; width: 6px; height: 6px; border-radius: 50%; background: var(--bakir); }
+
+/* ================= Hakkımızda ================= */
+.about-story__grid { display: grid; gap: var(--space-6); }
+.about-story__body { display: grid; gap: var(--space-4); font-size: var(--fs-lead); line-height: 1.6; color: var(--c-text-muted); max-width: 36em; }
+.specs {
+  margin-top: clamp(3rem, 2rem + 3vw, 5rem);
+  display: grid; grid-template-columns: repeat(2, 1fr);
+  border-top: 1px solid var(--cizgi-acik);
+}
+.specs__item { padding: var(--space-5) var(--space-3) var(--space-5) 0; border-bottom: 1px solid var(--cizgi-acik); }
+.specs dt { font-family: var(--font-mono); font-size: var(--fs-mono); letter-spacing: var(--tracking-mono); text-transform: uppercase; color: var(--c-accent); }
+.specs dd { margin-top: var(--space-1); font-family: var(--font-display); font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); font-weight: var(--fw-display); line-height: 1.15; }
+.agallery { margin-top: clamp(2.5rem, 1.5rem + 3vw, 4.5rem); display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-4); }
+.agallery__item { overflow: hidden; border-radius: var(--radius-m); aspect-ratio: 4 / 5; background: var(--kum); }
+.agallery__item img { width: 100%; height: 100%; object-fit: cover; }
+@media (min-width: 700px) { .specs { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1000px) {
+  .about-story__grid { grid-template-columns: 1fr 1fr; gap: var(--space-9); align-items: end; }
+  .specs { grid-template-columns: repeat(6, 1fr); }
+  .agallery { grid-template-columns: repeat(4, 1fr); gap: var(--space-5); }
+}
+
+.features { background: var(--kum); }
+.features__grid { margin-top: clamp(2.5rem, 1.5rem + 3vw, 4.5rem); display: grid; gap: var(--space-8) var(--space-7); }
+.fgroup__title { font-family: var(--font-display); font-size: 1.45rem; font-weight: 400; margin-bottom: var(--space-4); padding-bottom: var(--space-3); border-bottom: 1px solid var(--cizgi-acik); }
+.tech { display: grid; }
+.tech > div { display: flex; justify-content: space-between; gap: var(--space-4); padding-block: var(--space-3); border-bottom: 1px dashed var(--cizgi-acik); }
+.tech dt { color: var(--c-text-muted); }
+.tech dd { font-weight: 600; text-align: right; }
+@media (min-width: 760px) { .features__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1200px) {
+  .features__grid { grid-template-columns: repeat(3, 1fr); }
+  .fgroup--tech { grid-column: span 2; }
+}
+
+.charter { background: var(--lacivert); color: var(--kopuk); }
+.charter__grid { margin-top: clamp(2.5rem, 1.5rem + 3vw, 4.5rem); display: grid; gap: var(--space-8) var(--space-9); }
+.charter__block { display: grid; gap: var(--space-4); align-content: start; color: rgb(246 243 238 / 0.85); }
+.charter__block > p { max-width: 36em; }
+.charter__title { font-family: var(--font-display); font-size: 1.6rem; font-weight: var(--fw-display); color: var(--kopuk); padding-bottom: var(--space-3); border-bottom: 1px solid var(--kopuk-20); }
+.charter__note { font-size: var(--fs-small); color: rgb(246 243 238 / 0.7); }
+.charter strong { color: var(--kopuk); font-weight: 600; }
+.charter .link-cta { justify-self: start; color: var(--kopuk); }
+@media (min-width: 900px) { .charter__grid { grid-template-columns: 1fr 1fr; } }
+
+.about-cta { text-align: center; }
+.about-cta__inner { display: grid; justify-items: center; gap: var(--space-4); }
+.about-cta .lead { margin-inline: auto; }
+.about-cta__actions { margin-top: var(--space-4); display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: var(--space-4) var(--space-5); }
+.about-cta__mail { margin-top: var(--space-4); color: var(--c-text-muted); }
+.about-cta__mail a { text-decoration: none; border-bottom: 1px solid var(--cizgi-acik); }
+.about-cta__mail a:hover { border-bottom-color: currentColor; }
+
+/* ================= Tur sayfası: harita + fiyatlar ================= */
+.tour-main { padding-top: clamp(2.5rem, 1.5rem + 3vw, 4.5rem); }
+.tour-main__grid { display: grid; gap: var(--space-7); }
+.tour-main__info .note-box { margin-top: var(--space-7); }
+.tour-main .prices { margin-top: 0; padding-top: 0; border-top: 0; grid-template-columns: 1fr; gap: var(--space-5); }
+@media (min-width: 1000px) {
+  .tour-main__grid { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(2.5rem, 1rem + 4vw, 5rem); align-items: start; }
+  .tour-main__map { position: sticky; top: calc(var(--header-h) + var(--space-5)); }
+}
+
+/* Küçük rota haritası */
+.voyage { display: grid; gap: var(--space-3); }
+.voyage__map {
+  position: relative; width: 100%;
+  border-radius: var(--radius-l); overflow: hidden;
+  background: radial-gradient(ellipse at 30% 20%, #12304D, var(--gece) 75%);
+}
+.voyage__svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.voyage__land { fill: #E2D8C6; }
+.voyage__region { fill: rgb(212 167 124 / 0.14); stroke: var(--bakir-acik); stroke-width: 1.5; stroke-dasharray: 6 5; vector-effect: non-scaling-stroke; }
+.voyage__ghost { fill: none; stroke: rgb(246 243 238 / 0.45); stroke-width: 1.5; stroke-dasharray: 2 6; stroke-linecap: round; }
+.voyage__trail { fill: none; stroke: var(--bakir-acik); stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+.voyage.is-animated .voyage__trail { stroke-dashoffset: 1; }
+.voyage__dot { position: absolute; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--kopuk); box-shadow: 0 0 0 3px var(--lacivert); }
+.voyage__dot--from { background: var(--turkuaz); }
+.vlabel {
+  position: absolute; transform: translate(-50%, calc(-100% - 12px));
+  display: grid; justify-items: center; gap: 1px;
+  padding: 0.3rem 0.6rem; border-radius: var(--radius-s);
+  background: rgb(6 18 31 / 0.85); color: var(--kopuk);
+  font-weight: 600; font-size: 0.85rem; line-height: 1.2; white-space: nowrap; pointer-events: none;
+}
+.vlabel.is-region { transform: translate(-50%, calc(-100% - 4px)); }
+.vlabel.is-below { transform: translate(-50%, 12px); }
+.vlabel.is-region.is-below { transform: translate(-50%, 4px); }
+.vlabel-kind { font-family: var(--font-mono); font-size: 0.58rem; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; color: var(--bakir-acik); }
+.voyage__boat { position: absolute; left: 0; top: 0; width: clamp(34px, 2.6vw, 46px); transform: translate(-50%, -50%); filter: drop-shadow(0 3px 6px rgb(6 18 31 / 0.5)); }
+.voyage__boat svg { width: 100%; height: auto; display: block; }
+.js .voyage:not(.is-animated) .voyage__boat { visibility: hidden; }
+html:not(.js) .voyage__boat { display: none; }
+@media (prefers-reduced-motion: reduce) { .js .voyage:not(.is-animated) .voyage__boat { visibility: visible; } }
+.voyage__note { font-size: var(--fs-small); color: var(--c-text-muted); }
+
+/* ---- Tur sayfası: fiyat + diğer rotalar ---- */
+.others { padding-block: clamp(3rem, 2rem + 3vw, 5rem); border-top: 1px solid var(--cizgi-acik); }
+.others__title { font-family: var(--font-display); font-size: var(--fs-h3); font-weight: var(--fw-display); margin-bottom: var(--space-5); }
+.others__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: 0 var(--space-6); margin-bottom: var(--space-6); }
+.others__link { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); padding-block: var(--space-3); border-bottom: 1px solid var(--cizgi-acik); text-decoration: none; font-weight: 500; }
+.others__link .icon { width: 1rem; height: 1rem; color: var(--c-text-muted); transition: transform var(--dur-base) var(--ease-out-expo); }
+.others__link:hover .icon { transform: translateX(4px); }
+
+/* ---------- Hakkımızda: broşür indirme ---------- */
+.brochure {
+  margin-top: clamp(2.5rem, 1.5rem + 3vw, 4.5rem);
+  padding: clamp(1.5rem, 1rem + 2vw, 2.5rem);
+  display: grid; gap: var(--space-5);
+  align-items: center;
+  background: var(--kum);
+  border-radius: var(--radius-l, 16px);
+}
+.brochure__title { font-family: var(--font-display); font-weight: var(--fw-display); font-size: clamp(1.5rem, 1.2rem + 1vw, 2.1rem); line-height: 1.15; }
+.brochure__text p { margin-top: var(--space-2); color: var(--c-text-muted); }
+.brochure__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.brochure__btn .icon { width: 1.1rem; height: 1.1rem; }
+.brochure__btn { text-align: left; }
+.brochure__label { display: grid; line-height: 1.25; }
+.brochure__meta { font-size: 0.75em; opacity: 0.7; font-weight: 400; white-space: nowrap; }
+.btn--outline { --btn-bg: transparent; --btn-fg: var(--lacivert); border-color: var(--lacivert); }
+.btn--outline:hover { --btn-bg: rgb(11 31 51 / 0.06); }
+@media (min-width: 900px) {
+  .brochure { grid-template-columns: 1fr auto; }
+}
+@media (max-width: 599px) {
+  .brochure__btn { width: 100%; justify-content: flex-start; }
+}

@@ -1,0 +1,130 @@
+.route {
+  /* Kısa tutulur (kullanıcı isteği): kartlar sağlı sollu, durak başına ~%22 ekran */
+  --route-h: calc(var(--stops) * 22vh + 9rem);
+  --route-h: calc(var(--stops) * 22svh + 9rem);  /* +9rem: ilk karttaki teknik özellikler */
+  position: relative;
+  color: var(--kopuk);
+  background: var(--lacivert);
+  padding-top: clamp(4rem, 2.5rem + 5vw, 7rem);
+  padding-bottom: clamp(4rem, 2.5rem + 5vw, 7rem);
+  overflow: hidden;
+  overflow: clip;          /* clip: sticky canvas çalışsın (hidden kaydırma kabı yaratır) */
+  isolation: isolate;
+}
+.route .lead { color: rgb(246 243 238 / 0.8); }
+.route__water { position: absolute; inset: 0; z-index: -1; }
+.route__water::after { /* metin okunabilirliği için lacivert örtü */
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background:
+    linear-gradient(to bottom, var(--lacivert) 0%, rgb(11 31 51 / 0.35) 12%, rgb(11 31 51 / 0.35) 88%, var(--lacivert) 100%);
+}
+.route__water-static, .route__water-static img {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+}
+/* Ekran boyutunda, bölüm boyunca yapışkan canvas */
+.route__canvas { position: sticky; top: 0; width: 100%; height: 100vh; height: 100lvh; }
+.route__water-static { background: var(--lacivert); }
+.route__water-static img { object-fit: cover; opacity: 0.6; }
+.route__water.is-live .route__water-static,
+.route__water.is-pending .route__water-static { display: none; } /* WebGL bekleniyor: statik görsel indirilmez */
+
+.route__head { position: relative; text-align: center; display: grid; justify-items: center; }
+.route__head .eyebrow::after { content: ""; width: 2rem; height: 1px; background: currentColor; opacity: 0.7; }
+.route__head .lead { margin-top: var(--space-4); }
+
+.route__track {
+  position: relative;
+  height: var(--route-h);
+  margin-top: var(--space-8);
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+}
+.route__svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.route__path { fill: none; stroke-linecap: round; }
+.route__path--ghost { stroke: rgb(246 243 238 / 0.28); stroke-width: 1.5; stroke-dasharray: 2 10; }
+.route__path--trail { stroke: var(--bakir-acik); stroke-width: 2.5; filter: drop-shadow(0 0 6px rgb(212 167 124 / 0.5)); }
+
+.route__boat {
+  position: absolute; top: 0; left: 0;
+  width: clamp(76px, 5vw + 40px, 110px);
+  z-index: 3;
+  pointer-events: none;
+  will-change: transform;
+}
+.route__boat svg { width: 100%; height: auto; overflow: visible; }
+
+.route__stops { position: absolute; inset: 0; pointer-events: none; }
+.stop {
+  position: absolute;
+  top: calc((var(--i) + 0.5) / var(--stops) * 100%);
+  translate: 0 -50%;
+  width: min(22rem, calc(50% - 7rem));
+  padding: var(--space-5);
+  border-radius: var(--radius-m);
+  background: rgb(6 18 31 / 0.55);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--kopuk-12);
+  pointer-events: auto;
+}
+.stop--right { left: calc(50% + 6rem); }
+/* JS + hareket: tekne yaklaşınca belirir */
+.js.motion-ok .stop { opacity: 0; transform: translateY(28px); transition: opacity 0.8s var(--ease-soft), transform 1s var(--ease-out-expo); }
+.js.motion-ok .stop.is-visible { opacity: 1; transform: none; }
+.js .route__boat { visibility: hidden; }
+.js .route__boat[style*="transform"] { visibility: visible; }
+.stop--left { right: calc(50% + 6rem); text-align: right; }
+.stop__time { font-family: var(--font-mono); font-size: 0.85rem; letter-spacing: 0.12em; color: var(--bakir-acik); }
+.stop__title { margin-top: var(--space-2); font-family: var(--font-display); font-size: var(--fs-h3); line-height: 1.15; font-weight: var(--fw-display); }
+.stop__text { margin-top: var(--space-3); color: rgb(246 243 238 / 0.84); font-size: 0.98rem; }
+
+/* Teknik özellikler: ilk kartta, büyük altın rakam + küçük açıklama */
+.stop--specs { width: min(32rem, calc(50% - 7rem)); }
+.stop__specs {
+  margin-top: var(--space-5);
+  display: grid; grid-template-columns: repeat(3, max-content);
+  justify-content: space-between;   /* sütunlar içerik genişliğinde: "2 × 600 HP" komşusuna değmez */
+  gap: var(--space-4) var(--space-5);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--kopuk-12);
+}
+.spec { display: flex; flex-direction: column-reverse; gap: 0.2rem; }
+.spec__value {
+  font-family: var(--font-display);
+  font-weight: var(--fw-display);
+  font-size: clamp(1.25rem, 0.9rem + 0.8vw, 1.75rem);
+  line-height: 1.05;
+  color: var(--altin);
+  white-space: nowrap;
+  font-variant-numeric: lining-nums;
+}
+.spec__label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgb(246 243 238 / 0.72);
+}
+
+.route__closing {
+  position: relative;
+  margin-top: var(--space-8);
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-display);
+  line-height: 1.3;
+  
+}
+
+@media (max-width: 760px) {
+  .stop, .stop--left, .stop--right {
+    left: 4.75rem; right: var(--gutter);
+    width: auto;
+    text-align: left;
+  }
+  .route__track { margin-inline: 0; }
+  .route { --route-h: calc(var(--stops) * 230px + 10rem); }  /* +10rem: ilk karttaki özellikler */
+  .stop__specs { grid-template-columns: repeat(2, minmax(0, 1fr)); justify-content: stretch; }
+  .spec__value { font-size: 1.4rem; }  /* mobilde kartlar alt alta: üst üste binmesin */
+}

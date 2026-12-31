@@ -1,0 +1,103 @@
+.site-header {
+  position: fixed; inset: 0 0 auto 0;
+  z-index: var(--z-header);
+  height: var(--header-h);
+  color: var(--kopuk);
+  transition: background-color var(--dur-base) var(--ease-soft), box-shadow var(--dur-base) var(--ease-soft), transform var(--dur-base) var(--ease-out-expo);
+}
+.site-header::before { /* hero üzerinde okunabilirlik için hafif gölge */
+  content: ""; position: absolute; inset: 0 0 -40% 0; z-index: -1;
+  background: linear-gradient(to bottom, rgb(6 18 31 / 0.45), transparent);
+  transition: opacity var(--dur-base) var(--ease-soft);
+  pointer-events: none;
+}
+.site-header.is-solid { background: var(--c-header-solid); box-shadow: 0 1px 0 var(--kopuk-12); }
+.site-header.is-solid::before { opacity: 0; }
+.site-header__inner {
+  height: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto; padding-inline: var(--gutter);
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-5);
+}
+.logo {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 1.2rem + 0.6vw, 1.75rem);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  line-height: 1;
+  display: inline-flex; align-items: center; gap: 0.6rem;
+}
+/* Görsel logo: amblem + "ÇAKIRYILDIZ" yazısı (yükseklikler header'a göre) */
+.logo__mark { height: clamp(2.6rem, 2.2rem + 1vw, 3.5rem); width: auto; }
+.logo__word { height: clamp(0.85rem, 0.75rem + 0.35vw, 1.2rem); width: auto; }
+.site-header .logo img { filter: drop-shadow(0 1px 2px rgb(6 18 31 / 0.55)) drop-shadow(0 2px 10px rgb(6 18 31 / 0.35)); } /* hero fotoğrafı üzerinde okunabilirlik */
+.nav { display: none; margin-left: auto; }
+.nav__list { display: flex; gap: clamp(1.25rem, 0.5rem + 1.6vw, 2.5rem); }
+.nav__link {
+  position: relative;
+  font-size: 0.9rem; font-weight: 500; letter-spacing: 0.02em;
+  text-decoration: none;
+  padding-block: var(--space-2);
+}
+.nav__link::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
+  background: currentColor; transform: scaleX(0); transform-origin: right;
+  transition: transform var(--dur-base) var(--ease-out-expo);
+}
+.nav__link:hover::after, .nav__link[aria-current="true"]::after { transform: scaleX(1); transform-origin: left; }
+.site-header__actions { display: flex; align-items: center; gap: var(--space-2); }
+.header-phone { border: 1px solid var(--kopuk-20); }
+.header-phone:hover { background: var(--kopuk-12); }
+
+.menu-toggle { position: relative; z-index: calc(var(--z-menu) + 1); }
+.menu-toggle__bars { display: grid; gap: 6px; width: 22px; }
+.menu-toggle__bars span { display: block; height: 1.5px; background: currentColor; transition: transform var(--dur-base) var(--ease-out-expo); }
+.menu-toggle[aria-expanded="true"] .menu-toggle__bars span:first-child { transform: translateY(3.75px) rotate(45deg); }
+.menu-toggle[aria-expanded="true"] .menu-toggle__bars span:last-child { transform: translateY(-3.75px) rotate(-45deg); }
+
+/* ---------- Mobil tam ekran menü ---------- */
+.mmenu {
+  position: fixed; inset: 0; z-index: var(--z-menu);
+  background: var(--gece); color: var(--kopuk);
+  padding: calc(var(--header-h) + var(--space-6)) var(--gutter) calc(var(--space-6) + env(safe-area-inset-bottom));
+  display: flex; flex-direction: column; justify-content: space-between;
+  overflow-y: auto;
+}
+.mmenu__list { display: grid; gap: var(--space-2); }
+.mmenu__link {
+  display: flex; align-items: baseline; gap: var(--space-4);
+  font-family: var(--font-display); font-size: clamp(2.2rem, 9vw, 3.25rem); font-weight: var(--fw-display);
+  line-height: 1.15; text-decoration: none;
+}
+.mmenu__num { font-family: var(--font-mono); font-size: var(--fs-mono); color: var(--bakir-acik); letter-spacing: var(--tracking-mono); }
+.mmenu__foot { display: grid; gap: var(--space-4); padding-top: var(--space-6); border-top: 1px solid var(--kopuk-12); }
+.mmenu__phone { display: inline-flex; align-items: center; gap: var(--space-3); font-size: 1.25rem; text-decoration: none; }
+.mmenu__phone .icon { width: 1.4rem; height: 1.4rem; }
+.mmenu .btn { justify-self: start; }
+body.menu-open { overflow: hidden; }
+body.menu-open .site-header { background: transparent; box-shadow: none; z-index: calc(var(--z-menu) + 1); }
+body.menu-open .site-header::before { opacity: 0; }
+
+@media (min-width: 961px) {
+  .nav { display: block; }
+  .menu-toggle, .mmenu { display: none !important; }
+}
+
+/* ---------- Dil seçimi (EN | TR) ---------- */
+.lang {
+  display: inline-flex; align-items: center; gap: 2px;
+  padding: 3px; border-radius: var(--radius-pill);
+  border: 1px solid var(--kopuk-20);
+  font-size: 0.75rem; font-weight: 600; letter-spacing: 0.08em; line-height: 1;
+}
+.lang__cur, .lang__alt { display: inline-grid; place-items: center; min-width: 2.25rem; min-height: 2.25rem; padding: 0 0.55rem; border-radius: var(--radius-pill); }
+.lang__cur { background: var(--kopuk); color: var(--lacivert); }
+.lang__alt { color: var(--kopuk); text-decoration: none; opacity: 0.8; transition: opacity var(--dur-fast) var(--ease-soft), background-color var(--dur-fast) var(--ease-soft); }
+.lang__alt:hover { opacity: 1; background: var(--kopuk-12); }
+.lang--menu { align-self: flex-start; font-size: 0.85rem; }
+/* Dar ekranda: amblem + dil + telefon + menü sığsın diye logo yazısı gizlenir (ad, bağlantının aria-label'ında) */
+@media (max-width: 479px) {
+  .site-header .logo__word { display: none; }
+  .site-header .lang__cur, .site-header .lang__alt { min-width: 2rem; min-height: 2rem; padding: 0 0.45rem; }
+}

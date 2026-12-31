@@ -1,0 +1,142 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  color: var(--kopuk);
+  background: var(--gece);
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero__media { position: absolute; inset: 0; z-index: -1; }
+.hero__slide {
+  position: absolute; inset: 0;
+  visibility: hidden;
+  clip-path: inset(0 100% 0 0);           /* perde: soldan sağa açılır */
+}
+.hero__slide.is-active { visibility: visible; clip-path: inset(0 0 0 0); z-index: 1; }
+.hero__slide.is-entering { visibility: visible; z-index: 2; }
+.hero__poster, .hero__video {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+}
+.hero__poster { overflow: hidden; background: var(--gece); }
+/* Ken Burns: görsel en az ekranı kaplar; dar/dikey ekranda yükseklikten (3:2) boyutlanıp yanlardan taşar
+   (hero.ts bu taşmayı yana kayma payı olarak kullanır).
+   Ortalama `translate` ile DEĞİL, negatif margin ile yapılır: GSAP transform'u (x/scale) yazarken
+   CSS `translate` değeri kaybolabiliyor, o zaman görsel sağa kayıp solda lacivert zemin görünüyordu. */
+.hero__poster img {
+  position: absolute; top: 0; left: 50%;
+  height: 100%;
+  width: max(100%, 150vh);
+  width: max(100%, 150svh);
+  margin-left: calc(max(100%, 150vh) / -2);
+  margin-left: calc(max(100%, 150svh) / -2);
+  max-width: none;
+  object-fit: cover;
+  object-position: 50% 50%;
+  transform-origin: 50% 50%;
+  will-change: transform;
+}
+.hero__video { opacity: 0; transition: opacity 600ms var(--ease-soft); }
+.hero__video.is-ready { opacity: 1; }
+/* Karartma katmanı kaldırıldı (kullanıcı isteği: fotoğrafın üstünde lacivert alan olmasın).
+   Okunabilirlik yazı gölgesiyle sağlanır (aşağıda .hero__content / .hero__foot). */
+.hero__shade { display: none; }
+.hero__content, .hero__foot {
+  text-shadow: 0 1px 2px rgb(6 18 31 / 0.55), 0 2px 18px rgb(6 18 31 / 0.45);
+}
+.hero__content .btn { text-shadow: none; }
+
+.hero__content {
+  align-self: end;
+  width: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding: calc(var(--header-h) + var(--space-6)) var(--gutter) var(--space-6);
+}
+.hero__texts { display: grid; }
+.hero__text { grid-area: 1 / 1; align-self: end; visibility: hidden; }
+.hero__text .line-mask { padding-bottom: 0.12em; margin-bottom: -0.12em; }
+.hero__text.is-active { visibility: visible; }
+.hero__title {
+  font-family: var(--font-display);
+  font-size: var(--fs-display);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-display);
+  font-weight: var(--fw-display);
+  max-width: 14ch;
+}
+.hero__subtitle {
+  margin-top: var(--space-5);
+  font-size: var(--fs-lead);
+  color: var(--kopuk-72);
+  color: rgb(246 243 238 / 0.86);
+  max-width: 32em;
+}
+.hero__ctas { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
+.sr-only + .hero__ctas { margin-top: 0; } /* yazılar kapalıyken butonlar tek başına */
+
+.hero__foot {
+  width: 100%;
+  max-width: calc(var(--container) + var(--gutter) * 2);
+  margin-inline: auto;
+  padding: var(--space-4) var(--gutter) calc(var(--space-6) + env(safe-area-inset-bottom));
+  display: flex; align-items: end; justify-content: space-between; gap: var(--space-5);
+  border-top: 1px solid var(--kopuk-12);
+}
+.hero__controls { display: flex; align-items: center; gap: var(--space-4); }
+.hero__pause { color: rgb(246 243 238 / 0.8); border: 1px solid var(--kopuk-20); width: 2.5rem; height: 2.5rem; }
+.hero__pause:hover { background: var(--kopuk-12); color: var(--kopuk); }
+.hero__pause .icon { width: 1rem; height: 1rem; }
+.hero__pause .icon--play, .hero__pause[aria-pressed="true"] .icon--pause { display: none; }
+.hero__pause[aria-pressed="true"] .icon--play { display: block; }
+.no-js .hero__pause, html:not(.js) .hero__pause { display: none; }
+.hero__dots { display: flex; gap: clamp(1rem, 0.5rem + 2vw, 2.5rem); }
+.hero__dot {
+  display: grid; gap: var(--space-2);
+  min-width: 3.25rem; min-height: 2.75rem;
+  align-content: center;
+  text-align: left;
+  color: rgb(246 243 238 / 0.78);
+  transition: color var(--dur-fast) var(--ease-soft);
+}
+.hero__dot:hover, .hero__dot[aria-current="true"] { color: var(--kopuk); }
+/* Slayt göstergesi: belirgin numara + kalın çizgi; aktif slaytta altın ilerleme dolar */
+.hero__num { font-family: var(--font-mono); font-size: 1rem; font-weight: 600; letter-spacing: 0.08em; transition: transform var(--dur-fast) var(--ease-soft); transform-origin: left bottom; }
+.hero__dot[aria-current="true"] .hero__num { transform: scale(1.15); }
+.hero__bar {
+  position: relative; display: block;
+  height: 3px; border-radius: 3px;
+  width: clamp(4rem, 2.5rem + 5vw, 7.5rem);
+  background: rgb(246 243 238 / 0.34);
+  box-shadow: 0 1px 6px rgb(6 18 31 / 0.35);
+  overflow: hidden;
+}
+.hero__bar-fill { position: absolute; inset: 0; border-radius: inherit; background: var(--altin); transform: scaleX(0); transform-origin: left; }
+.hero__dot[aria-current="true"] .hero__bar-fill { transform: scaleX(var(--progress, 0)); }
+.hero__dot:hover .hero__bar { background: rgb(246 243 238 / 0.5); }
+/* Hareket azaltıldıysa ilerleme yok: aktif slaytın çizgisi dolu görünür */
+@media (prefers-reduced-motion: reduce) {
+  .hero__dot[aria-current="true"] .hero__bar-fill { transform: scaleX(1); }
+}
+
+.hero__scroll {
+  display: none;
+  align-items: center; gap: var(--space-3);
+  font-family: var(--font-mono); font-size: var(--fs-mono); letter-spacing: var(--tracking-mono); text-transform: uppercase;
+  text-decoration: none;
+  color: rgb(246 243 238 / 0.8);
+}
+.hero__scroll-line { width: 1px; height: 2.5rem; background: linear-gradient(var(--kopuk), transparent); transform-origin: top; animation: scrollLine 2.4s var(--ease-soft) infinite; }
+@keyframes scrollLine { 0% { transform: scaleY(0); } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+
+@media (min-width: 761px) {
+  .hero__scroll { display: inline-flex; }
+  .hero__content { padding-bottom: var(--space-8); }
+}
+@media (max-width: 480px) {
+  .hero__ctas .btn { flex: 1 1 100%; }
+}

@@ -1,0 +1,159 @@
+/* ---------- Teknede: dönen halka ---------- */
+.onboard {
+  --ob-w: clamp(7rem, 4.5rem + 7vw, 12.5rem);
+  position: relative;
+  min-height: 100vh;
+  min-height: max(100svh, 46rem);
+  display: grid;
+  place-items: center;
+  color: var(--c-text);
+  background:
+    radial-gradient(ellipse 55% 45% at 50% 50%, var(--kopuk) 0%, rgb(246 243 238 / 0) 100%),
+    var(--kum);
+  overflow: hidden;
+  overflow: clip;
+  isolation: isolate;
+}
+
+.onboard__stage { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+.js .onboard__ring { position: absolute; inset: 0; }
+.js .ob-item {
+  position: absolute; left: 50%; top: 50%;
+  width: var(--ob-w);
+  will-change: transform, opacity;
+  opacity: 0;               /* JS ilk konumları yazana kadar görünmez */
+}
+.ob-item__fig { margin: 0; }
+/* Kart tıklanınca büyük açılır (lightbox). Sahne pointer-events: none; yalnızca düğmeler tıklanır. */
+.ob-item__btn {
+  display: block; width: 100%;
+  padding: 0; border: 0; background: none; color: inherit;
+  cursor: pointer;
+  pointer-events: auto;
+  border-radius: var(--radius-m);
+}
+.ob-item__btn:focus-visible { outline: 2px solid var(--bakir-koyu); outline-offset: 4px; }
+.ob-item__media { transition: transform 0.45s var(--ease-out-expo), box-shadow 0.45s; }
+@media (hover: hover) {
+  .ob-item__btn:hover .ob-item__media,
+  .ob-item__btn:focus-visible .ob-item__media {
+    transform: scale(2);
+    box-shadow: 0 30px 50px -22px rgb(6 18 31 / 0.6), 0 0 0 1px rgb(11 31 51 / 0.08);
+  }
+}
+/* Üzerine gelinen kart diğerlerinin ve başlığın önüne çıkar */
+.onboard__stage:has(.ob-item__btn:hover), .onboard__stage:has(.ob-item__btn:focus-visible) { z-index: 2; }
+.js .ob-item:has(.ob-item__btn:hover), .js .ob-item:has(.ob-item__btn:focus-visible) { z-index: 200 !important; }
+
+/* ---------- Lightbox ---------- */
+.lightbox {
+  width: 100%; height: 100%; max-width: none; max-height: none;
+  margin: 0; padding: var(--space-6) var(--gutter);
+  border: 0; background: transparent; color: var(--kopuk);
+  overflow: hidden;
+}
+.lightbox[open] { display: grid; place-items: center; }
+.lightbox::backdrop { background: rgb(6 18 31 / 0.88); backdrop-filter: blur(6px); }
+.lightbox__fig { margin: 0; display: grid; justify-items: center; gap: var(--space-4); max-width: 100%; }
+.lightbox__media picture { display: block; }
+.lightbox__media img {
+  display: block;
+  width: auto; height: auto;
+  max-width: min(100%, 60rem);
+  max-height: calc(100svh - 9rem);
+  border-radius: var(--radius-m);
+  box-shadow: 0 40px 80px -30px rgb(0 0 0 / 0.7);
+}
+.lightbox__cap {
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  text-align: center;
+}
+.lightbox__close {
+  position: fixed; top: var(--space-5); right: var(--gutter);
+  width: 3rem; height: 3rem;
+  color: var(--kopuk);
+  background: rgb(246 243 238 / 0.12);
+  border: 1px solid rgb(246 243 238 / 0.35);
+}
+.lightbox__close:hover { background: rgb(246 243 238 / 0.22); }
+.lightbox__close .icon { width: 1.25rem; height: 1.25rem; }
+.lightbox__close:focus-visible { outline: 2px solid var(--kopuk); outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+  .lightbox[open] .lightbox__fig { animation: lb-in 0.35s cubic-bezier(0.22, 1, 0.36, 1); }
+  .lightbox[open]::backdrop { animation: lb-fade 0.3s ease-out; }
+}
+@keyframes lb-in { from { opacity: 0; transform: scale(0.94); } }
+@keyframes lb-fade { from { opacity: 0; } }
+html:has(.lightbox[open]) { overflow: hidden; }
+.ob-item__media {
+  display: block;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius-m);
+  overflow: hidden;
+  background: var(--kopuk);
+  box-shadow: 0 22px 40px -22px rgb(6 18 31 / 0.55), 0 0 0 1px rgb(11 31 51 / 0.06);
+}
+.ob-item__media img { width: 100%; height: 100%; object-fit: cover; }
+.ob-item__cap {
+  margin-top: 0.7rem;
+  font-family: var(--font-mono);
+  font-size: var(--fs-mono);
+  letter-spacing: var(--tracking-mono);
+  text-transform: uppercase;
+  text-align: center;
+  white-space: nowrap;
+  color: var(--lacivert);
+}
+
+.onboard__center {
+  position: relative; z-index: 1;
+  display: grid; justify-items: center;
+  max-width: 46rem;
+  padding: var(--space-9) var(--gutter);
+  text-align: center;
+  pointer-events: none;   /* metin kutusunun boşlukları altındaki kartları engellemesin */
+}
+.onboard__center > * { pointer-events: auto; }
+/* Kartlar metnin arkasından geçerken okunabilirlik için yumuşak hale */
+.onboard__center::before {
+  content: ""; position: absolute; inset: -6% -14%; z-index: -1; pointer-events: none;
+  background: radial-gradient(closest-side, rgb(246 243 238 / 0.94) 40%, rgb(246 243 238 / 0));
+}
+.onboard__center .eyebrow::after { content: ""; width: 2rem; height: 1px; background: currentColor; opacity: 0.7; }
+.onboard__title { max-width: 13ch; }
+.onboard__text { margin-top: var(--space-5); }
+.onboard__cta { margin-top: var(--space-6); }
+
+.onboard__pause {
+  position: absolute; z-index: 2;
+  right: var(--gutter); bottom: var(--space-6);
+  width: 2.75rem; height: 2.75rem;
+  color: var(--lacivert);
+  background: rgb(246 243 238 / 0.75);
+  border: 1px solid var(--cizgi-acik);
+}
+.onboard__pause:hover { background: var(--kopuk); }
+.onboard__pause .icon { width: 1rem; height: 1rem; }
+.onboard__pause .icon--play, .onboard__pause[aria-pressed="true"] .icon--pause { display: none; }
+.onboard__pause[aria-pressed="true"] .icon--play { display: block; }
+html:not(.js) .onboard__pause { display: none; }
+
+/* JS yoksa: halka yerine başlığın altında sade bir ızgara */
+html:not(.js) .onboard { display: flex; flex-direction: column-reverse; padding-bottom: var(--section-y); }
+html:not(.js) .onboard__stage { position: relative; inset: auto; }
+html:not(.js) .onboard__ring {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: var(--space-5);
+  max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter);
+}
+html:not(.js) .ob-item { width: var(--ob-w); }
+
+@media (max-width: 760px) {
+  .onboard { --ob-w: 10.5rem; min-height: max(100svh, 40rem); }
+  .onboard__center { padding-block: var(--space-8); }
+  .onboard__center::before { inset: -2% -4%; }
+  .ob-item__cap { font-size: 0.6875rem; letter-spacing: 0.1em; }
+  .onboard__pause { bottom: var(--space-4); }
+}

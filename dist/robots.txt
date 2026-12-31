@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cakiryildiz.com.tr/sitemap.xml

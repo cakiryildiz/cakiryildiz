@@ -1,0 +1,1053 @@
+{
+  "_readme": "Tüm müşteri metinleri bu dosyada. Yeni müşteri için bu dosyayı ve src/styles/tokens.css dosyasını değiştirin. '_' ile başlayan anahtarlar not amaçlıdır ve sitede gösterilmez.",
+  "meta": {
+    "lang": "tr",
+    "locale": "tr_TR",
+    "title": "Çakır Yıldız",
+    "description": "Bodrum çıkışlı ultra lüks gulet Çakır Yıldız ile özel mavi yolculuk: 5 kabin, 10 misafir; Gökova'dan Göcek'e, Yunan adalarına günlük ve haftalık kiralama.",
+    "siteUrl": "https://cakiryildiz.com.tr",
+    "ogImage": "/og.jpg",
+    "ogImageAlt": "Turkuaz koyda demirli, Türk bayraklı ahşap bir gulet",
+    "themeColor": "#0B1F33",
+    "_pagesNote": "Alt sayfaların başlık ve açıklamaları routesPage.meta ve about.meta içindedir."
+  },
+  "paths": {
+    "home": "/tr/",
+    "routes": "/tr/rotalar/",
+    "about": "/tr/hakkimizda/",
+    "gallery": "/tr/gorseller/",
+    "contact": "/tr/iletisim/"
+  },
+  "i18n": {
+    "label": "TR",
+    "switchLabel": "EN",
+    "switchLang": "en",
+    "switchAria": "View this page in English",
+    "groupLabel": "Dil"
+  },
+  "brand": {
+    "name": "Çakır Yıldız",
+    "tagline": "Denizin en sessiz hâli.",
+    "homeLabel": "Çakır Yıldız ana sayfa",
+    "_logoNote": "İsteğe bağlı. Kaldırılırsa marka adı yazı olarak gösterilir. Dosyalar: npm run assets:logo",
+    "logo": {
+      "mark": "/media/brand/logo-mark",
+      "wordmark": "/media/brand/logo-wordmark",
+      "full": "/media/brand/logo-full"
+    }
+  },
+  "contactInfo": {
+    "phoneDisplay": "+90 532 304 61 38",
+    "phoneHref": "tel:+905323046138",
+    "whatsappNumber": "905323046138",
+    "whatsappMessage": "Merhaba, Çakır Yıldız ile bir tur planlamak istiyorum.",
+    "email": "info@cakiryildiz.com.tr",
+    "address": "Bodrum, Muğla",
+    "region": "Bodrum, Muğla",
+    "instagramUrl": "https://www.instagram.com/cakiryildiz.yachting/",
+    "instagramLabel": "@cakiryildiz.yachting",
+    "kvkkUrl": "#kvkk",
+    "kvkkLabel": "KVKK"
+  },
+  "a11y": {
+    "skipLink": "İçeriğe geç",
+    "menuOpen": "Menüyü aç",
+    "menuClose": "Menüyü kapat",
+    "mainNav": "Ana menü",
+    "callUs": "Bizi arayın",
+    "newTab": "(yeni sekmede açılır)",
+    "currentPage": "(bu sayfa)"
+  },
+  "nav": [
+    {
+      "label": "Rotalar",
+      "href": "/tr/rotalar/"
+    },
+    {
+      "label": "Görseller",
+      "href": "/tr/gorseller/"
+    },
+    {
+      "label": "Hakkımızda",
+      "href": "/tr/hakkimizda/"
+    },
+    {
+      "label": "İletişim",
+      "href": "/tr/iletisim/"
+    }
+  ],
+  "hero": {
+    "regionLabel": "Öne çıkan anlar",
+    "slideNavLabel": "Görüntü seçimi",
+    "slideButtonLabel": "görüntüsünü göster",
+    "intervalMs": 7000,
+    "slides": [
+      {
+        "title": "Kıyı uzaklaştıkça, kendinize yaklaşırsınız.",
+        "subtitle": "Ege koylarında, yalnızca size ayrılmış bir gün.",
+        "alt": "Turkuaz koyda demirli iki direkli ahşap gulet, kıçta dalgalanan Türk bayrağı",
+        "image": "hero-1",
+        "zoom": "in",
+        "pan": "left"
+      },
+      {
+        "title": "Saati unutun. Güneş size haber verir.",
+        "subtitle": "Telefonun çekmediği koylarda zaman yeniden yavaşlar.",
+        "alt": "Lacivert denizde demirli gulet ve etrafında köpüklü bir yay çizen bot, kuşbakışı",
+        "image": "hero-2",
+        "zoom": "in",
+        "pan": "right"
+      },
+      {
+        "title": "Bazı akşamlar ömür boyu anlatılır.",
+        "subtitle": "Gün batımında demir atın; gerisi kendiliğinden gelir.",
+        "alt": "Gün batımında, turuncu gökyüzü altında botuyla birlikte ilerleyen gulet",
+        "image": "hero-3",
+        "zoom": "out",
+        "pan": "left"
+      }
+    ],
+    "ctaPrimary": {
+      "label": "Rotaları keşfedin",
+      "href": "/tr/rotalar/"
+    },
+    "ctaSecondary": {
+      "label": "Hemen yerini ayırt",
+      "href": "#iletisim"
+    },
+    "scrollHint": "Kaydırın",
+    "pauseLabel": "Görüntü hareketini durdur",
+    "playLabel": "Görüntü hareketini başlat",
+    "_motion": "zoom: 'in' | 'out' (yakınlaşma yönü), pan: 'left' | 'right' (kameranın kaydığı yön). İsteğe bağlı 'video': 'hero-1' eklenirse /media/video/hero-1-{720,1080}.{mp4,webm} görselin üstünde oynatılır."
+  },
+  "route": {
+    "id": "rota",
+    "boatLabel": "Rotada ilerleyen tekne",
+    "stops": [
+      {
+        "title": "Ege'yi keşfet"
+      },
+      {
+        "title": "Konforlu bir geziyi hak ediyorsun"
+      }
+    ],
+    "specs": {
+      "label": "Teknik özellikler",
+      "_note": "İlk kartta ('Ege'yi keşfet') başlığın altında gösterilir. Boy 38,5 m (kullanıcı kararı; broşürde 41 m yazıyor).",
+      "items": [
+        {
+          "value": "38,5 m",
+          "label": "Boy"
+        },
+        {
+          "value": "10",
+          "label": "Misafir"
+        },
+        {
+          "value": "5",
+          "label": "Kabin"
+        },
+        {
+          "value": "7",
+          "label": "Mürettebat"
+        },
+        {
+          "value": "2 × 600 HP",
+          "label": "Motor"
+        },
+        {
+          "value": "Bodrum",
+          "label": "Liman"
+        }
+      ]
+    },
+    "label": "Rota",
+    "_note": "Kartlarda yalnızca başlık gösterilir (kullanıcı isteği). İsteğe bağlı 'time' ve 'text' eklenebilir."
+  },
+  "onboard": {
+    "id": "teknede",
+    "title": "Premium bir geziye hazır mısın?",
+    "text": "Sizin için her detayı düşündük",
+    "cta": {
+      "label": "Rotaları keşfedin",
+      "href": "/tr/rotalar/"
+    },
+    "listLabel": "Teknede sizi bekleyenler",
+    "pauseLabel": "Dönen görselleri durdur",
+    "playLabel": "Dönen görselleri başlat",
+    "openLabel": "Büyüt",
+    "closeLabel": "Kapat",
+    "_note": "Görseller scripts/build-images.mjs → ORBIT içinde kırpılır. Sunulmayan bir hizmeti buradan silin.",
+    "items": [
+      {
+        "image": "ob-yelken",
+        "label": "Yelkenle seyir",
+        "alt": "Lacivert denizde iki yelkeni açık ilerleyen gulet"
+      },
+      {
+        "image": "ob-kamara",
+        "label": "Kamaralar",
+        "alt": "Lumbozlu, çift kişilik yataklı ahşap kamara"
+      },
+      {
+        "image": "ob-salon",
+        "label": "Salon",
+        "alt": "Beyaz koltuklu, ahşap tavanlı geniş salon"
+      },
+      {
+        "image": "ob-guverte",
+        "label": "Baş güverte",
+        "alt": "Tik kaplı baş güverte ve açık deniz"
+      },
+      {
+        "image": "ob-kaptan",
+        "label": "Kaptan köşkü",
+        "alt": "Ahşap dümen ve seyir kontrolleri"
+      },
+      {
+        "image": "ob-sezlong",
+        "label": "Güneşlenme minderleri",
+        "alt": "Güvertede tentenin yanında beyaz minderler"
+      },
+      {
+        "image": "ob-ana-kamara",
+        "label": "Ana kamara",
+        "alt": "Ortada yatağı olan, lumbozlu geniş ana kamara"
+      },
+      {
+        "image": "ob-yemek",
+        "label": "Yemek salonu",
+        "alt": "Çiçeklerle süslenmiş ahşap yemek masası"
+      },
+      {
+        "image": "ob-pruva",
+        "label": "Pruva",
+        "alt": "Durgun suda geminin ahşap pruvası ve ağı"
+      },
+      {
+        "image": "ob-banyo",
+        "label": "Banyolu kamaralar",
+        "alt": "Cam duşakabinli, ahşap dolaplı banyo"
+      },
+      {
+        "image": "ob-kano",
+        "label": "Kano",
+        "alt": "Güvertede bekleyen sarı kano"
+      },
+      {
+        "image": "ob-misafir",
+        "label": "Misafir kamarası",
+        "alt": "Lavabolu, çift kişilik yataklı misafir kamarası"
+      },
+      {
+        "image": "ob-tik",
+        "label": "El işçiliği",
+        "alt": "Yan güvertede cilalı ahşap pencere çerçevesi"
+      },
+      {
+        "image": "ob-servis",
+        "label": "Servis tezgâhı",
+        "alt": "Salondaki ahşap servis tezgâhı ve yemek masası"
+      },
+      {
+        "image": "ob-kose",
+        "label": "Oturma köşesi",
+        "alt": "Kırmızı U koltuklu, merdivenli alt kat oturma köşesi"
+      }
+    ]
+  },
+  "tours": {
+    "id": "turlar",
+    "cta": "Müsaitlik sorun",
+    "ctaHref": "#iletisim",
+    "card": {
+      "title": "Günlük ve haftalık kiralama",
+      "tag": "5 kabin · 10 misafire kadar konaklama",
+      "text": "Tekne ve mürettebat yalnızca size ve davetlilerinize ayrılır. Haftalık kiralamada biniş cumartesi, iniş bir sonraki cumartesi sabahıdır; mayıs ve ekimde farklı süreler konuşulabilir.",
+      "priceFrom": "başlayan fiyatlarla",
+      "prices": [
+        {
+          "label": "Günlük",
+          "price": "7.000 €",
+          "unit": "/ gün"
+        },
+        {
+          "label": "Haftalık",
+          "price": "49.000 €",
+          "unit": "/ hafta"
+        }
+      ],
+      "image": "tour-cove",
+      "alt": "Yeşil tepelerin önünde demirli gulet; güvertede güneşlenen misafirler",
+      "secondary": {
+        "label": "Rotaları görün",
+        "href": "/tr/rotalar/"
+      }
+    }
+  },
+  "contact": {
+    "id": "iletisim",
+    "eyebrow": "İletişim",
+    "title": "Turunuzu birlikte oluşturalım.",
+    "subtitle": "Formu doldurun ya da hemen yazın. Fiyat ve müsaitlik taleplerinize aynı gün içinde yanıt veriyoruz.",
+    "phoneLabel": "Telefon",
+    "whatsappCta": "WhatsApp'tan yazın",
+    "addressLabel": "Adres",
+    "form": {
+      "label": "Tur talep formu",
+      "requiredNote": "* ile işaretli alanlar zorunludur.",
+      "fields": {
+        "name": {
+          "label": "Adınız",
+          "autocomplete": "name"
+        },
+        "phone": {
+          "label": "Telefon",
+          "placeholder": "05XX XXX XX XX",
+          "autocomplete": "tel"
+        },
+        "email": {
+          "label": "E-posta",
+          "placeholder": "ornek@eposta.com",
+          "autocomplete": "email"
+        },
+        "date": {
+          "label": "Tercih ettiğiniz tarih"
+        },
+        "guests": {
+          "label": "Kişi sayısı",
+          "placeholder": "Örn. 6"
+        },
+        "tour": {
+          "label": "Tur türü",
+          "placeholder": "Seçiniz",
+          "options": [
+            {
+              "value": "gunluk",
+              "label": "Günlük kiralama"
+            },
+            {
+              "value": "haftalik",
+              "label": "Haftalık mavi yolculuk"
+            }
+          ]
+        },
+        "route": {
+          "label": "Rota",
+          "placeholder": "Henüz karar vermedim"
+        },
+        "message": {
+          "label": "Mesajınız",
+          "placeholder": "Hayalinizdeki günü bize anlatın…"
+        },
+        "kvkk": {
+          "label": "Kişisel verilerimin iletişim amacıyla işlenmesini kabul ediyorum.",
+          "linkLabel": "Aydınlatma Metni",
+          "linkHref": "#kvkk"
+        }
+      },
+      "errors": {
+        "required": "Bu alan zorunludur.",
+        "name": "Lütfen adınızı yazın.",
+        "phone": "Geçerli bir Türkiye telefon numarası girin (örn. 0532 123 45 67).",
+        "email": "Geçerli bir e-posta adresi girin.",
+        "date": "Lütfen bugünden sonraki bir tarih seçin.",
+        "guests": "Kişi sayısı 1 ile 50 arasında olmalıdır.",
+        "kvkk": "Devam etmek için onay vermeniz gerekiyor.",
+        "summary": "Lütfen işaretli alanları kontrol edin.",
+        "network": "Mesajınız şu an gönderilemedi. Lütfen tekrar deneyin ya da bizi arayın."
+      },
+      "submit": "Talebimi gönder",
+      "sending": "Gönderiliyor…",
+      "success": {
+        "title": "Teşekkürler.",
+        "text": "Mesajınız yola çıktı; en kısa sürede sizi arıyoruz.",
+        "again": "Yeni bir talep gönderin"
+      },
+      "phoneMode": "tr",
+      "_phoneModeNote": "'tr': yalnızca Türkiye numarası; 'intl': ülke kodlu uluslararası numara (Türkiye numarası da kabul)."
+    },
+    "emailLabel": "E-posta",
+    "instagramLabel": "Instagram"
+  },
+  "whatsappFab": {
+    "label": "WhatsApp'tan yazın"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "backToTop": "Başa dön"
+  },
+  "noscript": "Bu sitenin bazı etkileşimleri JavaScript gerektirir; içeriğin tamamı yine de okunabilir.",
+  "_navNote": "'#...' bağlantıları ana sayfa bölümleridir; alt sayfalarda otomatik olarak '/#...' yapılır.",
+  "pricing": {
+    "_note": "Kaynak: Gulet Çakır Yıldız 2027 bilgi formu (assets/docs). Boş hücre için '—'.",
+    "title": "2027 sezonu fiyatları",
+    "caption": "2027 sezonu aylara göre günlük ve haftalık kiralama fiyatları (euro)",
+    "monthLabel": "Ay",
+    "dailyLabel": "Günlük",
+    "weeklyLabel": "Haftalık",
+    "closedLabel": "Kapalı",
+    "rows": [
+      {
+        "month": "Mayıs",
+        "daily": "7.000 €",
+        "weekly": "49.000 €"
+      },
+      {
+        "month": "Haziran",
+        "daily": "7.000 €",
+        "weekly": "49.000 €"
+      },
+      {
+        "month": "Temmuz",
+        "closed": true
+      },
+      {
+        "month": "Ağustos",
+        "daily": "8.000 €",
+        "weekly": "56.000 €"
+      },
+      {
+        "month": "Eylül",
+        "daily": "7.000 €",
+        "weekly": "49.000 €"
+      },
+      {
+        "month": "Ekim",
+        "daily": "7.000 €",
+        "weekly": "49.000 €"
+      }
+    ],
+    "notes": [
+      "Fiyatlara KDV dahil değildir.",
+      "Yakıt, mürettebat, liman çıkış işlemleri ve teknenin sigortası fiyata dahildir; kumanya (yiyecek ve içecek) dahil değildir.",
+      "Fiyat ve müsaitlik taleplerinize aynı gün içinde yanıt veriyoruz. Bilgi almak herhangi bir yükümlülük doğurmaz."
+    ],
+    "detailsLink": {
+      "label": "Fiyata neler dahil, iptal koşulları",
+      "href": "/tr/hakkimizda/#kiralama"
+    },
+    "apa": {
+      "title": "APA %25",
+      "text": "Kiralama bedeline ek olarak, bedelin %25’i oranında bir ön ödeme alınır. Bu tutar kumanya, servis botu yakıtı, yabancı sulardaki liman ücretleri ve Yunan adaları için gümrük ve transitlog masrafları gibi yolculuk sırasındaki değişken giderler için kullanılır. Harcamalar tur sonunda faturalarıyla paylaşılır; kalan tutar iade edilir."
+    }
+  },
+  "routesTeaser": {
+    "id": "rotalar",
+    "title": "Popüler rotalar",
+    "featured": [
+      "bodrum-gokova",
+      "bodrum-yunan-adalari",
+      "antalya-gocek",
+      "fethiye-marmaris"
+    ],
+    "cta": {
+      "label": "Tüm rotaları görün",
+      "href": "/tr/rotalar/"
+    },
+    "cardCta": "Bu rotayı sorun"
+  },
+  "routesPage": {
+    "meta": {
+      "title": "Rotalar · Çakır Yıldız",
+      "description": "Çakır Yıldız rotaları: Bodrum – Gökova, Bodrum – Marmaris, Bodrum – Göcek, Fethiye – Marmaris, Antalya – Göcek ve Bodrum, Fethiye, Marmaris çıkışlı Yunan adaları."
+    },
+    "hero": {
+      "eyebrow": "Rotalar",
+      "title": "Rotalar",
+      "lead": "Türkiye kıyılarında beş, Yunan adalarına üç rota. Size uygun olanı birlikte konuşalım.",
+      "image": "hero-2",
+      "alt": "Lacivert denizde demirli gulet ve etrafında köpüklü bir yay çizen bot, kuşbakışı"
+    },
+    "filterLabel": "Rotaları süz",
+    "filters": [
+      {
+        "value": "all",
+        "label": "Tümü"
+      },
+      {
+        "value": "tr",
+        "label": "Türkiye kıyıları"
+      },
+      {
+        "value": "gr",
+        "label": "Yunan adaları"
+      }
+    ],
+    "askCta": "Bu rotayı sorun",
+    "formCta": "Formla talep edin",
+    "waMessage": "Merhaba, Çakır Yıldız ile {rota} rotası hakkında bilgi almak istiyorum.",
+    "regionLabels": {
+      "tr": "Türkiye kıyıları",
+      "gr": "Yunan adaları"
+    },
+    "notes": {
+      "title": "Bilmeniz gerekenler",
+      "items": [
+        {
+          "text": "Haftalık kiralamada biniş cumartesi, iniş bir sonraki cumartesi sabahıdır. Mayıs ve ekimde farklı süreler konuşulabilir."
+        },
+        {
+          "text": "Yunan adaları rotalarında gümrükteki yurt dışı çıkış ve giriş masrafları, transitlog ve yabancı sulardaki liman vergileri ile palamar ücretleri fiyata dahil değildir. Kapasite bu rotalarda da 10 misafirdir.",
+          "region": "gr"
+        }
+      ]
+    },
+    "items": [
+      {
+        "id": "bodrum-gokova",
+        "title": "Bodrum – Gökova",
+        "from": "bodrum",
+        "to": "gokova",
+        "region": "tr",
+        "image": "tour-cove",
+        "alt": "Yeşil tepelerin önünde demirli gulet"
+      },
+      {
+        "id": "bodrum-marmaris",
+        "title": "Bodrum – Marmaris",
+        "from": "bodrum",
+        "to": "marmaris",
+        "region": "tr",
+        "image": "hero-1",
+        "alt": "Turkuaz koyda demirli iki direkli ahşap gulet"
+      },
+      {
+        "id": "bodrum-gocek",
+        "title": "Bodrum – Göcek",
+        "from": "bodrum",
+        "to": "gocek",
+        "region": "tr",
+        "image": "hero-2",
+        "alt": "Lacivert denizde demirli gulet, kuşbakışı"
+      },
+      {
+        "id": "fethiye-marmaris",
+        "title": "Fethiye – Marmaris",
+        "from": "fethiye",
+        "to": "marmaris",
+        "region": "tr",
+        "image": "gal-01",
+        "alt": "Lacivert denizde iki yelkeni açık ilerleyen gulet"
+      },
+      {
+        "id": "antalya-gocek",
+        "title": "Antalya – Göcek",
+        "from": "antalya",
+        "to": "gocek",
+        "region": "tr",
+        "image": "hero-3",
+        "alt": "Gün batımında botuyla birlikte ilerleyen gulet"
+      },
+      {
+        "id": "bodrum-yunan-adalari",
+        "title": "Bodrum – Yunan adaları",
+        "from": "bodrum",
+        "to": "yunan-adalari",
+        "region": "gr",
+        "image": "boat-day",
+        "alt": "Turkuaz suda demirli iki direkli gulet, kuşbakışı"
+      },
+      {
+        "id": "fethiye-yunan-adalari",
+        "title": "Fethiye – Yunan adaları",
+        "from": "fethiye",
+        "to": "yunan-adalari",
+        "region": "gr",
+        "image": "tour-sunset",
+        "alt": "Gün batımında turuncu suda ilerleyen gulet"
+      },
+      {
+        "id": "marmaris-yunan-adalari",
+        "title": "Marmaris – Yunan adaları",
+        "from": "marmaris",
+        "to": "yunan-adalari",
+        "region": "gr",
+        "image": "tour-special",
+        "alt": "Gulet güvertesinde beyaz minderli oturma alanı"
+      }
+    ],
+    "listLabel": "Rota listesi",
+    "_placesNote": "Harita konumları (WGS84). 'radiusKm' olan yerler haritada çember (bölge) olarak çizilir. Değişince: npm run assets:map",
+    "places": {
+      "bodrum": {
+        "name": "Bodrum",
+        "lat": 37.0335,
+        "lon": 27.43
+      },
+      "marmaris": {
+        "name": "Marmaris",
+        "lat": 36.851,
+        "lon": 28.274
+      },
+      "gocek": {
+        "name": "Göcek",
+        "lat": 36.753,
+        "lon": 28.939
+      },
+      "fethiye": {
+        "name": "Fethiye",
+        "lat": 36.623,
+        "lon": 29.106
+      },
+      "antalya": {
+        "name": "Antalya",
+        "lat": 36.884,
+        "lon": 30.704
+      },
+      "gokova": {
+        "name": "Gökova",
+        "lat": 36.96,
+        "lon": 28.0,
+        "radiusKm": 18
+      },
+      "yunan-adalari": {
+        "name": "Yunan adaları",
+        "lat": 36.45,
+        "lon": 27.55,
+        "radiusKm": 50
+      }
+    },
+    "cardCta": "Rotayı inceleyin",
+    "_notesNote": "'region' verilen not yalnızca o bölgedeki rotaların sayfasında gösterilir; rotalar listesinde hepsi görünür.",
+    "tour": {
+      "metaDescription": "{rota}: {from} kalkışlı, {to} varışlı rota. Çakır Yıldız ile özel gulet kiralama; 2027 fiyatları ve kiralama koşulları.",
+      "lead": "Kalkış: {from} · Varış: {to}",
+      "backLabel": "Tüm rotalar",
+      "fromLabel": "Kalkış",
+      "toLabel": "Varış",
+      "mapNote": "Harita temsilîdir. Çizgi, kalkış ve varış arasındaki yaklaşık deniz hattını gösterir; Gökova ve Yunan adaları yaklaşık bölge olarak işaretlenmiştir.",
+      "mapLabel": "{rota} rota haritası",
+      "boatLabel": "Rotada ilerleyen tekne",
+      "pricesEyebrow": "Fiyatlar",
+      "otherRoutes": "Diğer rotalar"
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "Hakkımızda · Çakır Yıldız",
+      "description": "Bodrum çıkışlı 38,5 metrelik ultra lüks gulet Çakır Yıldız: 5 kabin, 10 misafir, tekne özellikleri, fiyata dahil olanlar ve kiralama koşulları."
+    },
+    "hero": {
+      "eyebrow": "Hakkımızda",
+      "title": "Bodrum'dan açılan bir yıldız.",
+      "lead": "Rotasına Bodrum'dan çıkan Çakır Yıldız, ferah ortak alanları, eksiksiz mutfağı ve zengin su sporları donanımıyla Ege koylarında rahat ve keyifli bir mavi yolculuk vaat ediyor.",
+      "image": "hero-1",
+      "alt": "Turkuaz koyda demirli iki direkli ahşap gulet, kıçta dalgalanan Türk bayrağı"
+    },
+    "story": {
+      "eyebrow": "Biz",
+      "title": "Aynı anda tek bir misafir grubu. Sizinki.",
+      "body": [
+        "Çakır Yıldız, 38,5 metrelik ultra lüks bir gulet. Klimalı beş kabininde 10 misafir ağırlıyor; tekne ve mürettebat kiralama boyunca yalnızca size ve davetlilerinize ayrılıyor.",
+        "Rotalarımız Bodrum, Gökova, Marmaris, Göcek, Fethiye ve Antalya kıyılarından Yunan adalarına uzanıyor.",
+        "Fiyat ve müsaitlik taleplerinize aynı gün içinde yanıt veriyoruz. Bilgi almak herhangi bir yükümlülük doğurmaz."
+      ]
+    },
+    "specs": {
+      "label": "Teknenin künyesi",
+      "items": [
+        {
+          "label": "Boy",
+          "value": "38,5 m"
+        },
+        {
+          "label": "En",
+          "value": "8,9 m"
+        },
+        {
+          "label": "Kabin",
+          "value": "5"
+        },
+        {
+          "label": "Misafir",
+          "value": "10"
+        },
+        {
+          "label": "Motor",
+          "value": "2 × 600 HP"
+        },
+        {
+          "label": "Liman",
+          "value": "Bodrum"
+        }
+      ]
+    },
+    "brochure": {
+      "title": "Tekne broşürü",
+      "items": [
+        {
+          "label": "Broşürü indir",
+          "lang": "tr",
+          "href": "/docs/cakiryildiz-tanitim-tr.pdf",
+          "file": "Cakiryildiz-Brosur-TR.pdf",
+          "meta": "PDF · 4 MB"
+        }
+      ]
+    },
+    "gallery": [
+      {
+        "image": "ob-salon",
+        "alt": "Beyaz koltuklu, ahşap tavanlı geniş salon"
+      },
+      {
+        "image": "ob-ana-kamara",
+        "alt": "Ortada yatağı olan, lumbozlu geniş ana kamara"
+      },
+      {
+        "image": "ob-yemek",
+        "alt": "Çiçeklerle süslenmiş ahşap yemek masası"
+      },
+      {
+        "image": "ob-banyo",
+        "alt": "Cam duşakabinli, ahşap dolaplı banyo"
+      }
+    ],
+    "features": {
+      "eyebrow": "Tekne",
+      "title": "Tekne özellikleri",
+      "groups": [
+        {
+          "title": "Konaklama",
+          "items": [
+            "Bir master, bir double ve üç triple olmak üzere 5 kabin",
+            "10 misafire kadar konaklama; Yunan adaları rotasında da kapasite aynı",
+            "Her kabinde televizyon, müzik sistemi ve klima",
+            "Duş kabinli özel banyo, ev tipi tuvalet, havlu takımları ve saç kurutma makinesi",
+            "Salonda bar, yemek alanı, oturma köşesi, TV-DVD ve müzik sistemi",
+            "Klima teknenin tamamında, kullanım sınırı olmadan"
+          ]
+        },
+        {
+          "title": "Güverte",
+          "items": [
+            "Tik kaplı güverte",
+            "Kıç güvertede açık havada yemek masası ve oturma grubu",
+            "Baş güvertede dinlenme alanı ve güneşlenme minderleri",
+            "Müzik sistemi, denize iniş merdiveni ve duş"
+          ]
+        },
+        {
+          "title": "Mutfak",
+          "items": [
+            "Fırın, buzdolabı ve derin dondurucu",
+            "Meşrubat ve şarap soğutucuları, buz makinesi",
+            "Kahve, filtre kahve ve espresso makineleri"
+          ]
+        },
+        {
+          "title": "Deniz ve eğlence",
+          "items": [
+            "Su sporlarına eşlik eden 115 HP servis botu",
+            "Kano, su kayağı, ringo ve SUP",
+            "Balık tutma takımı; maske, palet ve şnorkel",
+            "Tavla, okey ve oyun kâğıtları"
+          ]
+        }
+      ],
+      "techTitle": "Genel donanım ve teknik",
+      "tech": [
+        {
+          "label": "Sınıf",
+          "value": "Ultra lüks gulet"
+        },
+        {
+          "label": "Jeneratör",
+          "value": "2 × 69 kW + 38 kW"
+        },
+        {
+          "label": "Klima",
+          "value": "Tüm teknede"
+        },
+        {
+          "label": "Bağlantı",
+          "value": "Türk sularında internet, uydu anteni"
+        },
+        {
+          "label": "Su",
+          "value": "Su arıtma ve sıcak su sistemi"
+        },
+        {
+          "label": "Atık su",
+          "value": "Sürekli çalışan biyolojik pis su arıtma sistemi"
+        },
+        {
+          "label": "Güvenlik",
+          "value": "Can yelekleri, yangın söndürücüler"
+        },
+        {
+          "label": "Seyir",
+          "value": "Yelken ve navigasyon ekipmanları"
+        }
+      ]
+    },
+    "charter": {
+      "id": "kiralama",
+      "eyebrow": "Kiralama bilgileri",
+      "title": "Net, sürprizsiz.",
+      "includedTitle": "Fiyata dahil",
+      "included": [
+        "Kalkış limanındaki masraflar ve çıkış işlemleri",
+        "Seyir belgesi ve acente işlemlerinin masrafları",
+        "Palamar (bağlama) ücretleri",
+        "Mürettebatın hizmeti",
+        "Teknede kullanılan su",
+        "Dizel ve benzin yakıtı",
+        "Yatak takımları ve banyo havluları",
+        "Teknedeki tüm ekipmanların kullanımı",
+        "Teknenin sigortası"
+      ],
+      "excludedTitle": "Fiyata dahil değil",
+      "excluded": [
+        "KDV",
+        "Kumanya (yiyecek ve içecekler)",
+        "Su sporlarında kullanılan servis botunun yakıtı",
+        "Havalimanı ile tekne arası transfer",
+        "Yunan adalarına geçilirse gümrükteki yurt dışı çıkış ve giriş masrafları",
+        "Yurt dışı için transitlog masrafı",
+        "Yabancı sulardaki liman vergileri ve palamar ücretleri",
+        "Rota üzerindeki antik kent girişleri ve isteğe bağlı kara gezileri"
+      ],
+      "insuranceNote": "Kendiniz için bir seyahat sigortası yaptırmanızı öneririz.",
+      "durationTitle": "Kiralama süreleri",
+      "duration": "Sezonun yoğun döneminde tekne haftalık kiralanır: biniş cumartesi, iniş bir sonraki cumartesi sabahıdır. Mayıs ve ekimde daha kısa ya da farklı süreler konuşulabilir. Kesin biniş ve iniş saatleri sözleşmede yer alır.",
+      "cancelTitle": "İptal koşulları",
+      "cancelIntro": "Kesinti, iptalin tekneye biniş tarihinden ne kadar önce yapıldığına göre belirlenir:",
+      "cancel": [
+        {
+          "when": "Binişe 90 gün ve fazlası:",
+          "text": "Toplam tur bedelinin %20'si ödenen kaporadan düşülür, geri kalanı iade edilir."
+        },
+        {
+          "when": "Binişe 89–30 gün kala:",
+          "text": "Toplam tur bedelinin %40'ı ödenen kaporadan düşülür, geri kalanı iade edilir."
+        },
+        {
+          "when": "Binişe 29 gün veya daha az:",
+          "text": "İade yapılmaz; tur bedelinin tamamı tahsil edilir."
+        }
+      ],
+      "pricesLink": {
+        "label": "2027 fiyatlarını görün",
+        "href": "/tr/#turlar"
+      }
+    },
+    "cta": {
+      "title": "Müsaitlik ve fiyat sorun.",
+      "text": "Aynı gün içinde yanıt veriyoruz.",
+      "formCta": {
+        "label": "Talep formu",
+        "href": "/tr/iletisim/"
+      }
+    }
+  },
+  "gallery": {
+    "id": "gorseller",
+    "title": "Çakır Yıldız'dan kareler",
+    "label": "Fotoğraf galerisi",
+    "prevLabel": "Önceki fotoğraf",
+    "nextLabel": "Sonraki fotoğraf",
+    "slideLabel": "{n} / {total}",
+    "_note": "Görseller scripts/build-images.mjs → GALLERY (gal-01…12) ve INTERIOR (gal-13…35) dizilerinden üretilir; galerideki sıra bu listedir.",
+    "items": [
+      {
+        "image": "gal-01",
+        "alt": "Lacivert denizde iki yelkeni açık ilerleyen gulet, kuşbakışı"
+      },
+      {
+        "image": "gal-02",
+        "alt": "Koyda demirli gulet; güvertede minderler ve tente"
+      },
+      {
+        "image": "gal-03",
+        "alt": "Tik kaplı baş güverte ve açık deniz"
+      },
+      {
+        "image": "gal-04",
+        "alt": "Güvertede beyaz güneşlenme minderleri"
+      },
+      {
+        "image": "gal-05",
+        "alt": "Kıç güvertede beyaz minderli U koltuk ve ahşap sehpalar"
+      },
+      {
+        "image": "gal-06",
+        "alt": "Durgun suda geminin ahşap pruvası ve ağı"
+      },
+      {
+        "image": "gal-07",
+        "alt": "Beyaz koltuklu, ahşap tavanlı salon"
+      },
+      {
+        "image": "gal-14",
+        "alt": "Salonun genel görünümü: beyaz koltuklar, televizyon ve yemek masası"
+      },
+      {
+        "image": "gal-15",
+        "alt": "Salonda beyaz koltuklar, ahşap sehpa ve arkada koşu bandı"
+      },
+      {
+        "image": "gal-16",
+        "alt": "Salonda yan yana oturma alanı ve yemek masası"
+      },
+      {
+        "image": "gal-33",
+        "alt": "Akşam ışığında salon: yemek masası ve koltuklar"
+      },
+      {
+        "image": "gal-34",
+        "alt": "Salonda keten koltuk, ahşap sehpa ve televizyon"
+      },
+      {
+        "image": "gal-08",
+        "alt": "Salonda servis tezgâhı ve yemek masası"
+      },
+      {
+        "image": "gal-13",
+        "alt": "Salonda çiçekli ahşap yemek masası ve kolçaklı sandalyeler"
+      },
+      {
+        "image": "gal-17",
+        "alt": "Salonda ahşap basamaklar ve boy aynası"
+      },
+      {
+        "image": "gal-19",
+        "alt": "Salondan aşağıya inen ahşap kaplı koridor"
+      },
+      {
+        "image": "gal-18",
+        "alt": "Ahşap kaplı koridordan salona çıkan merdiven"
+      },
+      {
+        "image": "gal-09",
+        "alt": "Ortada yatağı olan, lumbozlu ana kamara"
+      },
+      {
+        "image": "gal-10",
+        "alt": "Televizyonlu, çift kişilik yataklı kamara"
+      },
+      {
+        "image": "gal-35",
+        "alt": "Akşam ışığında geniş kamara: yatak ve oturma alanı"
+      },
+      {
+        "image": "gal-22",
+        "alt": "Geniş kamarada yatak, gardıroplar ve oturma köşesi"
+      },
+      {
+        "image": "gal-20",
+        "alt": "Kamarada deri oturma köşesi ve ahşap dolaplar"
+      },
+      {
+        "image": "gal-23",
+        "alt": "Kamarada pencere önünde ahşap masa ve deri tabure"
+      },
+      {
+        "image": "gal-21",
+        "alt": "Kamarada yuvarlak hatlı ahşap dolap, kapı ve boy aynası"
+      },
+      {
+        "image": "gal-24",
+        "alt": "Çift kişilik yataklı, ahşap kaplı kamara"
+      },
+      {
+        "image": "gal-26",
+        "alt": "İki ayrı yataklı kamara, ortada komodin ve ayna"
+      },
+      {
+        "image": "gal-32",
+        "alt": "Tek kişilik yataklı kamara"
+      },
+      {
+        "image": "gal-12",
+        "alt": "Cam duşakabinli, ahşap dolaplı banyo"
+      },
+      {
+        "image": "gal-27",
+        "alt": "Çanak lavabolu, ahşap kaplı banyo"
+      },
+      {
+        "image": "gal-25",
+        "alt": "Beyaz duş kabini ve ahşap kapı çerçevesi"
+      },
+      {
+        "image": "gal-28",
+        "alt": "Ahşap dolaplı, boydan boya uzanan mutfak"
+      },
+      {
+        "image": "gal-29",
+        "alt": "Mutfakta evye, tezgâh ve ahşap dolaplar"
+      },
+      {
+        "image": "gal-30",
+        "alt": "Mutfak tezgâhı ve lumbozlar"
+      },
+      {
+        "image": "gal-31",
+        "alt": "Kırmızı minderli oturma köşesi ve üstünde yatak"
+      },
+      {
+        "image": "gal-11",
+        "alt": "Ahşap dümen ve seyir kontrolleri"
+      }
+    ]
+  },
+  "contactPage": {
+    "meta": {
+      "title": "İletişim · Çakır Yıldız",
+      "description": "Çakır Yıldız ile iletişim: telefon, WhatsApp, e-posta ve talep formu. Fiyat ve müsaitlik taleplerinize aynı gün içinde yanıt veriyoruz."
+    },
+    "hero": {
+      "eyebrow": "İletişim",
+      "title": "Bize ulaşın.",
+      "lead": "Fiyat ve müsaitlik taleplerinize aynı gün içinde yanıt veriyoruz. Bilgi almak herhangi bir yükümlülük doğurmaz.",
+      "image": "hero-3",
+      "alt": "Gün batımında, turuncu gökyüzü altında botuyla birlikte ilerleyen gulet"
+    }
+  },
+  "galleryPage": {
+    "meta": {
+      "title": "Görseller · Çakır Yıldız",
+      "description": "Çakır Yıldız gulet fotoğrafları: güverte, salon, kamaralar ve seyir."
+    },
+    "hero": {
+      "eyebrow": "Görseller",
+      "title": "Çakır Yıldız'dan kareler",
+      "lead": "Güverteden salona, kamaralardan dümene; fotoğraflarla tekne.",
+      "image": "hero-2",
+      "alt": "Lacivert denizde demirli gulet ve etrafında köpüklü bir yay çizen bot, kuşbakışı"
+    }
+  },
+  "privacy": {
+    "title": "Kişisel Verilerin Korunması Aydınlatma Metni",
+    "closeLabel": "Kapat",
+    "_note": "Kullanıcının verdiği KVKK metni. E-posta adresi metinde geçerse bağlantıya dönüşür.",
+    "intro": "APOLLON TURİZM SANAYİ ve TİCARET A.Ş. (“Çakır Yıldız”) olarak, 6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında veri sorumlusu sıfatıyla sizi bilgilendirmek isteriz.",
+    "sections": [
+      {
+        "title": "İşlenen veriler",
+        "text": "Ad soyad, telefon numarası, e-posta adresi, tercih edilen tarih, misafir sayısı ve mesajınızda paylaştığınız bilgiler."
+      },
+      {
+        "title": "İşleme amacı",
+        "text": "Rezervasyon ve bilgi taleplerinizi yanıtlamak, fiyat ve müsaitlik bilgisi sunmak, sizinle iletişim kurmak."
+      },
+      {
+        "title": "Hukuki sebep",
+        "text": "Bir sözleşmenin kurulması için gerekli olması ve açık rızanız."
+      },
+      {
+        "title": "Aktarım",
+        "text": "Verileriniz yalnızca talebinizi yanıtlamak için gerekli olduğu ölçüde, hizmet aldığımız iş ortaklarıyla (ör. e-posta ve barındırma hizmeti sağlayıcıları) paylaşılabilir; bunun dışında üçüncü kişilere aktarılmaz."
+      },
+      {
+        "title": "Saklama süresi",
+        "text": "Verileriniz talebiniz sonuçlandıktan sonra yasal süreler boyunca saklanır, ardından silinir."
+      },
+      {
+        "title": "Haklarınız",
+        "text": "KVKK’nın 11. maddesi kapsamındaki haklarınızı kullanmak için info@cakiryildiz.com.tr adresi üzerinden bize ulaşabilirsiniz."
+      }
+    ]
+  }
+}

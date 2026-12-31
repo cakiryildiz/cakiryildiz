@@ -1,0 +1,1053 @@
+{
+  "_readme": "Tüm müşteri metinleri bu dosyada. Yeni müşteri için bu dosyayı ve src/styles/tokens.css dosyasını değiştirin. '_' ile başlayan anahtarlar not amaçlıdır ve sitede gösterilmez.",
+  "meta": {
+    "lang": "en",
+    "locale": "en_GB",
+    "title": "Çakır Yıldız",
+    "description": "Çakır Yıldız, an ultra-luxury gulet based in Bodrum: private blue cruises with 5 cabins for 10 guests, daily and weekly charters from Gökova to Göcek and the Greek Islands.",
+    "siteUrl": "https://cakiryildiz.com.tr",
+    "ogImage": "/og.jpg",
+    "ogImageAlt": "A wooden gulet flying the Turkish flag, anchored in a turquoise bay",
+    "themeColor": "#0B1F33",
+    "_pagesNote": "Alt sayfaların başlık ve açıklamaları routesPage.meta ve about.meta içindedir."
+  },
+  "paths": {
+    "home": "/",
+    "routes": "/routes/",
+    "about": "/about/",
+    "gallery": "/gallery/",
+    "contact": "/contact/"
+  },
+  "i18n": {
+    "label": "EN",
+    "switchLabel": "TR",
+    "switchLang": "tr",
+    "switchAria": "Bu sayfayı Türkçe görüntüle",
+    "groupLabel": "Language"
+  },
+  "brand": {
+    "name": "Çakır Yıldız",
+    "tagline": "The quietest side of the sea.",
+    "homeLabel": "Çakır Yıldız home",
+    "_logoNote": "İsteğe bağlı. Kaldırılırsa marka adı yazı olarak gösterilir. Dosyalar: npm run assets:logo",
+    "logo": {
+      "mark": "/media/brand/logo-mark",
+      "wordmark": "/media/brand/logo-wordmark",
+      "full": "/media/brand/logo-full"
+    }
+  },
+  "contactInfo": {
+    "phoneDisplay": "+90 532 304 61 38",
+    "phoneHref": "tel:+905323046138",
+    "whatsappNumber": "905323046138",
+    "whatsappMessage": "Hello, I would like to plan a trip with Çakır Yıldız.",
+    "email": "info@cakiryildiz.com.tr",
+    "address": "Bodrum, Muğla",
+    "region": "Bodrum, Muğla",
+    "instagramUrl": "https://www.instagram.com/cakiryildiz.yachting/",
+    "instagramLabel": "@cakiryildiz.yachting",
+    "kvkkUrl": "#kvkk",
+    "kvkkLabel": "Privacy"
+  },
+  "a11y": {
+    "skipLink": "Skip to content",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "mainNav": "Main menu",
+    "callUs": "Call us",
+    "newTab": "(opens in a new tab)",
+    "currentPage": "(current page)"
+  },
+  "nav": [
+    {
+      "label": "Routes",
+      "href": "/routes/"
+    },
+    {
+      "label": "Gallery",
+      "href": "/gallery/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact/"
+    }
+  ],
+  "hero": {
+    "regionLabel": "Highlights",
+    "slideNavLabel": "Choose an image",
+    "slideButtonLabel": "show image",
+    "intervalMs": 7000,
+    "slides": [
+      {
+        "title": "The further the shore, the closer you come to yourself.",
+        "subtitle": "A day in the Aegean bays, reserved only for you.",
+        "alt": "Two-masted wooden gulet anchored in a turquoise bay, a Turkish flag at the stern",
+        "image": "hero-1",
+        "zoom": "in",
+        "pan": "left"
+      },
+      {
+        "title": "Forget the clock. The sun will tell you.",
+        "subtitle": "In bays beyond phone signal, time slows down again.",
+        "alt": "Gulet anchored in deep blue sea, a tender drawing a foamy arc around it, aerial view",
+        "image": "hero-2",
+        "zoom": "in",
+        "pan": "right"
+      },
+      {
+        "title": "Some evenings are retold for a lifetime.",
+        "subtitle": "Drop anchor at sunset; the rest follows on its own.",
+        "alt": "Gulet sailing with its tender under an orange sunset sky",
+        "image": "hero-3",
+        "zoom": "out",
+        "pan": "left"
+      }
+    ],
+    "ctaPrimary": {
+      "label": "Explore the routes",
+      "href": "/routes/"
+    },
+    "ctaSecondary": {
+      "label": "Book your place now",
+      "href": "#contact"
+    },
+    "scrollHint": "Scroll",
+    "pauseLabel": "Pause image motion",
+    "playLabel": "Play image motion",
+    "_motion": "zoom: 'in' | 'out' (yakınlaşma yönü), pan: 'left' | 'right' (kameranın kaydığı yön). İsteğe bağlı 'video': 'hero-1' eklenirse /media/video/hero-1-{720,1080}.{mp4,webm} görselin üstünde oynatılır."
+  },
+  "route": {
+    "id": "a-day",
+    "boatLabel": "Boat moving along the route",
+    "stops": [
+      {
+        "title": "Discover the Aegean"
+      },
+      {
+        "title": "You deserve a comfortable journey"
+      }
+    ],
+    "specs": {
+      "label": "Technical specifications",
+      "_note": "İlk kartta ('Ege'yi keşfet') başlığın altında gösterilir. Boy 38,5 m (kullanıcı kararı; broşürde 41 m yazıyor).",
+      "items": [
+        {
+          "value": "38.5 m",
+          "label": "Length"
+        },
+        {
+          "value": "10",
+          "label": "Guests"
+        },
+        {
+          "value": "5",
+          "label": "Cabins"
+        },
+        {
+          "value": "7",
+          "label": "Crew"
+        },
+        {
+          "value": "2 × 600 HP",
+          "label": "Engine"
+        },
+        {
+          "value": "Bodrum",
+          "label": "Home port"
+        }
+      ]
+    },
+    "label": "Route",
+    "_note": "Kartlarda yalnızca başlık gösterilir (kullanıcı isteği). İsteğe bağlı 'time' ve 'text' eklenebilir."
+  },
+  "onboard": {
+    "id": "onboard",
+    "title": "Ready for a premium journey?",
+    "text": "We have thought of every detail for you",
+    "cta": {
+      "label": "Explore the routes",
+      "href": "/routes/"
+    },
+    "listLabel": "What awaits you on board",
+    "pauseLabel": "Pause rotating images",
+    "playLabel": "Play rotating images",
+    "openLabel": "Enlarge",
+    "closeLabel": "Close",
+    "_note": "Görseller scripts/build-images.mjs → ORBIT içinde kırpılır. Sunulmayan bir hizmeti buradan silin.",
+    "items": [
+      {
+        "image": "ob-yelken",
+        "label": "Sailing",
+        "alt": "Gulet sailing on deep blue sea with both sails up"
+      },
+      {
+        "image": "ob-kamara",
+        "label": "Cabins",
+        "alt": "Wooden cabin with portholes and a double bed"
+      },
+      {
+        "image": "ob-salon",
+        "label": "Saloon",
+        "alt": "Spacious saloon with white sofas and a wooden ceiling"
+      },
+      {
+        "image": "ob-guverte",
+        "label": "Foredeck",
+        "alt": "Teak foredeck and open sea"
+      },
+      {
+        "image": "ob-kaptan",
+        "label": "Wheelhouse",
+        "alt": "Wooden helm and navigation controls"
+      },
+      {
+        "image": "ob-sezlong",
+        "label": "Sunbathing cushions",
+        "alt": "White cushions on deck next to the awning"
+      },
+      {
+        "image": "ob-ana-kamara",
+        "label": "Master cabin",
+        "alt": "Spacious master cabin with portholes and a central bed"
+      },
+      {
+        "image": "ob-yemek",
+        "label": "Dining saloon",
+        "alt": "Wooden dining table decorated with flowers"
+      },
+      {
+        "image": "ob-pruva",
+        "label": "Bow",
+        "alt": "The boat's wooden bow and net over calm water"
+      },
+      {
+        "image": "ob-banyo",
+        "label": "En-suite cabins",
+        "alt": "Bathroom with a glass shower and wooden cabinets"
+      },
+      {
+        "image": "ob-kano",
+        "label": "Kayak",
+        "alt": "Yellow kayak waiting on deck"
+      },
+      {
+        "image": "ob-misafir",
+        "label": "Guest cabin",
+        "alt": "Guest cabin with a washbasin and a double bed"
+      },
+      {
+        "image": "ob-tik",
+        "label": "Craftsmanship",
+        "alt": "Varnished wooden window frame on the side deck"
+      },
+      {
+        "image": "ob-servis",
+        "label": "Service counter",
+        "alt": "Wooden service counter and dining table in the saloon"
+      },
+      {
+        "image": "ob-kose",
+        "label": "Lounge corner",
+        "alt": "Lower-deck lounge corner with a red U-shaped sofa and stairs"
+      }
+    ]
+  },
+  "tours": {
+    "id": "prices",
+    "cta": "Ask about availability",
+    "ctaHref": "#contact",
+    "card": {
+      "title": "Daily & weekly charter",
+      "tag": "5 cabins · accommodation for up to 10 guests",
+      "text": "The boat and crew are reserved for you and your guests only. Weekly charters embark on Saturday and disembark the following Saturday morning; different durations can be discussed in May and October.",
+      "priceFrom": "starting from",
+      "prices": [
+        {
+          "label": "Daily",
+          "price": "€7,000",
+          "unit": "/ day"
+        },
+        {
+          "label": "Weekly",
+          "price": "€49,000",
+          "unit": "/ week"
+        }
+      ],
+      "image": "tour-cove",
+      "alt": "Gulet anchored in front of green hills; guests sunbathing on deck",
+      "secondary": {
+        "label": "See the routes",
+        "href": "/routes/"
+      }
+    }
+  },
+  "contact": {
+    "id": "contact",
+    "eyebrow": "Contact",
+    "title": "Let's create your tour together.",
+    "subtitle": "Fill in the form or message us right away. We reply to price and availability requests on the same day.",
+    "phoneLabel": "Phone",
+    "whatsappCta": "Message us on WhatsApp",
+    "addressLabel": "Address",
+    "form": {
+      "label": "Charter request form",
+      "requiredNote": "Fields marked * are required.",
+      "fields": {
+        "name": {
+          "label": "Your name",
+          "autocomplete": "name"
+        },
+        "phone": {
+          "label": "Phone",
+          "placeholder": "+44 7700 900000",
+          "autocomplete": "tel"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "name@example.com",
+          "autocomplete": "email"
+        },
+        "date": {
+          "label": "Preferred date"
+        },
+        "guests": {
+          "label": "Number of guests",
+          "placeholder": "e.g. 6"
+        },
+        "tour": {
+          "label": "Charter type",
+          "placeholder": "Please select",
+          "options": [
+            {
+              "value": "gunluk",
+              "label": "Daily charter"
+            },
+            {
+              "value": "haftalik",
+              "label": "Weekly blue cruise"
+            }
+          ]
+        },
+        "route": {
+          "label": "Route",
+          "placeholder": "Not decided yet"
+        },
+        "message": {
+          "label": "Your message",
+          "placeholder": "Tell us about the days you have in mind…"
+        },
+        "kvkk": {
+          "label": "I consent to my personal data being processed so that you can contact me.",
+          "linkLabel": "Privacy notice",
+          "linkHref": "#kvkk"
+        }
+      },
+      "errors": {
+        "required": "This field is required.",
+        "name": "Please enter your name.",
+        "phone": "Please enter a valid phone number including the country code (e.g. +44 7700 900000).",
+        "email": "Please enter a valid email address.",
+        "date": "Please choose a date after today.",
+        "guests": "Number of guests must be between 1 and 50.",
+        "kvkk": "Please give your consent to continue.",
+        "summary": "Please check the highlighted fields.",
+        "network": "Your message could not be sent right now. Please try again or call us."
+      },
+      "submit": "Send my request",
+      "sending": "Sending…",
+      "success": {
+        "title": "Thank you.",
+        "text": "Your message is on its way; we will call you as soon as possible.",
+        "again": "Send a new request"
+      },
+      "phoneMode": "intl",
+      "_phoneModeNote": "'tr': yalnızca Türkiye numarası; 'intl': ülke kodlu uluslararası numara (Türkiye numarası da kabul)."
+    },
+    "emailLabel": "Email",
+    "instagramLabel": "Instagram"
+  },
+  "whatsappFab": {
+    "label": "Message us on WhatsApp"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "noscript": "Some interactions on this site require JavaScript; all content remains readable.",
+  "_navNote": "'#...' bağlantıları ana sayfa bölümleridir; alt sayfalarda otomatik olarak '/#...' yapılır.",
+  "pricing": {
+    "_note": "Kaynak: Gulet Çakır Yıldız 2027 bilgi formu (assets/docs). Boş hücre için '—'.",
+    "title": "2027 season prices",
+    "caption": "2027 season daily and weekly charter prices by month (euro)",
+    "monthLabel": "Month",
+    "dailyLabel": "Daily",
+    "weeklyLabel": "Weekly",
+    "closedLabel": "Closed",
+    "rows": [
+      {
+        "month": "May",
+        "daily": "€7,000",
+        "weekly": "€49,000"
+      },
+      {
+        "month": "June",
+        "daily": "€7,000",
+        "weekly": "€49,000"
+      },
+      {
+        "month": "July",
+        "closed": true
+      },
+      {
+        "month": "August",
+        "daily": "€8,000",
+        "weekly": "€56,000"
+      },
+      {
+        "month": "September",
+        "daily": "€7,000",
+        "weekly": "€49,000"
+      },
+      {
+        "month": "October",
+        "daily": "€7,000",
+        "weekly": "€49,000"
+      }
+    ],
+    "notes": [
+      "Prices exclude VAT.",
+      "Fuel, crew, port departure procedures and boat insurance are included; provisions (food and drinks) are not.",
+      "We reply to price and availability requests on the same day. Asking for information creates no obligation."
+    ],
+    "detailsLink": {
+      "label": "What's included, cancellation terms",
+      "href": "/about/#charter"
+    },
+    "apa": {
+      "title": "APA 25%",
+      "text": "An Advance Provisioning Allowance of 25% of the charter fee is paid in addition to the charter fee. It covers variable costs during the cruise such as provisions, tender fuel, port fees in foreign waters and customs/transit log costs for the Greek islands. All expenses are shared with receipts at the end of the charter, and any unused balance is refunded."
+    }
+  },
+  "routesTeaser": {
+    "id": "routes",
+    "title": "Popular routes",
+    "featured": [
+      "bodrum-gokova",
+      "bodrum-yunan-adalari",
+      "antalya-gocek",
+      "fethiye-marmaris"
+    ],
+    "cta": {
+      "label": "See all routes",
+      "href": "/routes/"
+    },
+    "cardCta": "Ask about this route"
+  },
+  "routesPage": {
+    "meta": {
+      "title": "Routes · Çakır Yıldız",
+      "description": "Çakır Yıldız routes: Bodrum – Gökova, Bodrum – Marmaris, Bodrum – Göcek, Fethiye – Marmaris, Antalya – Göcek and the Greek Islands from Bodrum, Fethiye and Marmaris."
+    },
+    "hero": {
+      "eyebrow": "Routes",
+      "title": "Routes",
+      "lead": "Five routes along the Turkish coast, three to the Greek Islands. Let's talk about the one that suits you.",
+      "image": "hero-2",
+      "alt": "Gulet anchored in deep blue sea, a tender drawing a foamy arc around it, aerial view"
+    },
+    "filterLabel": "Filter routes",
+    "filters": [
+      {
+        "value": "all",
+        "label": "All"
+      },
+      {
+        "value": "tr",
+        "label": "Turkish coast"
+      },
+      {
+        "value": "gr",
+        "label": "Greek Islands"
+      }
+    ],
+    "askCta": "Ask about this route",
+    "formCta": "Request via form",
+    "waMessage": "Hello, I would like information about the {rota} route with Çakır Yıldız.",
+    "regionLabels": {
+      "tr": "Turkish coast",
+      "gr": "Greek Islands"
+    },
+    "notes": {
+      "title": "Good to know",
+      "items": [
+        {
+          "text": "Weekly charters embark on Saturday and disembark the following Saturday morning. Different durations can be discussed in May and October."
+        },
+        {
+          "text": "On Greek Islands routes, customs exit and entry costs, the transit log, and port taxes and mooring fees in foreign waters are not included in the price. Capacity on these routes is also 10 guests.",
+          "region": "gr"
+        }
+      ]
+    },
+    "items": [
+      {
+        "id": "bodrum-gokova",
+        "title": "Bodrum – Gökova",
+        "from": "bodrum",
+        "to": "gokova",
+        "region": "tr",
+        "image": "tour-cove",
+        "alt": "Gulet anchored in front of green hills"
+      },
+      {
+        "id": "bodrum-marmaris",
+        "title": "Bodrum – Marmaris",
+        "from": "bodrum",
+        "to": "marmaris",
+        "region": "tr",
+        "image": "hero-1",
+        "alt": "Two-masted wooden gulet anchored in a turquoise bay"
+      },
+      {
+        "id": "bodrum-gocek",
+        "title": "Bodrum – Göcek",
+        "from": "bodrum",
+        "to": "gocek",
+        "region": "tr",
+        "image": "hero-2",
+        "alt": "Gulet anchored in deep blue sea, aerial view"
+      },
+      {
+        "id": "fethiye-marmaris",
+        "title": "Fethiye – Marmaris",
+        "from": "fethiye",
+        "to": "marmaris",
+        "region": "tr",
+        "image": "gal-01",
+        "alt": "Gulet sailing on deep blue sea with both sails up"
+      },
+      {
+        "id": "antalya-gocek",
+        "title": "Antalya – Göcek",
+        "from": "antalya",
+        "to": "gocek",
+        "region": "tr",
+        "image": "hero-3",
+        "alt": "Gulet sailing with its tender at sunset"
+      },
+      {
+        "id": "bodrum-yunan-adalari",
+        "title": "Bodrum – Greek Islands",
+        "from": "bodrum",
+        "to": "yunan-adalari",
+        "region": "gr",
+        "image": "boat-day",
+        "alt": "Two-masted gulet anchored in turquoise water, aerial view"
+      },
+      {
+        "id": "fethiye-yunan-adalari",
+        "title": "Fethiye – Greek Islands",
+        "from": "fethiye",
+        "to": "yunan-adalari",
+        "region": "gr",
+        "image": "tour-sunset",
+        "alt": "Gulet sailing on orange water at sunset"
+      },
+      {
+        "id": "marmaris-yunan-adalari",
+        "title": "Marmaris – Greek Islands",
+        "from": "marmaris",
+        "to": "yunan-adalari",
+        "region": "gr",
+        "image": "tour-special",
+        "alt": "Seating area with white cushions on the gulet's deck"
+      }
+    ],
+    "listLabel": "List of routes",
+    "_placesNote": "Harita konumları (WGS84). 'radiusKm' olan yerler haritada çember (bölge) olarak çizilir. Değişince: npm run assets:map",
+    "places": {
+      "bodrum": {
+        "name": "Bodrum",
+        "lat": 37.0335,
+        "lon": 27.43
+      },
+      "marmaris": {
+        "name": "Marmaris",
+        "lat": 36.851,
+        "lon": 28.274
+      },
+      "gocek": {
+        "name": "Göcek",
+        "lat": 36.753,
+        "lon": 28.939
+      },
+      "fethiye": {
+        "name": "Fethiye",
+        "lat": 36.623,
+        "lon": 29.106
+      },
+      "antalya": {
+        "name": "Antalya",
+        "lat": 36.884,
+        "lon": 30.704
+      },
+      "gokova": {
+        "name": "Gökova",
+        "lat": 36.96,
+        "lon": 28.0,
+        "radiusKm": 18
+      },
+      "yunan-adalari": {
+        "name": "Greek Islands",
+        "lat": 36.45,
+        "lon": 27.55,
+        "radiusKm": 50
+      }
+    },
+    "cardCta": "View route",
+    "_notesNote": "'region' verilen not yalnızca o bölgedeki rotaların sayfasında gösterilir; rotalar listesinde hepsi görünür.",
+    "tour": {
+      "metaDescription": "{rota}: a route from {from} to {to}. Private gulet charter with Çakır Yıldız; 2027 prices and charter terms.",
+      "lead": "Departure: {from} · Arrival: {to}",
+      "backLabel": "All routes",
+      "fromLabel": "Departure",
+      "toLabel": "Arrival",
+      "mapNote": "The map is indicative. The line shows an approximate sea route between departure and arrival; Gökova and the Greek Islands are marked as approximate areas.",
+      "mapLabel": "{rota} route map",
+      "boatLabel": "Boat moving along the route",
+      "pricesEyebrow": "Prices",
+      "otherRoutes": "Other routes"
+    }
+  },
+  "about": {
+    "meta": {
+      "title": "About · Çakır Yıldız",
+      "description": "Çakır Yıldız, a 38.5-metre ultra-luxury gulet based in Bodrum: 5 cabins, 10 guests, boat features, what's included and charter terms."
+    },
+    "hero": {
+      "eyebrow": "About",
+      "title": "A star setting sail from Bodrum.",
+      "lead": "Setting out from Bodrum, Çakır Yıldız promises a comfortable and enjoyable blue cruise in the Aegean bays, with spacious common areas, a fully equipped galley and a rich range of water sports equipment.",
+      "image": "hero-1",
+      "alt": "Two-masted wooden gulet anchored in a turquoise bay, a Turkish flag at the stern"
+    },
+    "story": {
+      "eyebrow": "Us",
+      "title": "One group of guests at a time. Yours.",
+      "body": [
+        "Çakır Yıldız is a 38.5-metre ultra-luxury gulet. Its five air-conditioned cabins host 10 guests; the boat and crew are reserved for you and your guests only throughout the charter.",
+        "Our routes stretch from the coasts of Bodrum, Gökova, Marmaris, Göcek, Fethiye and Antalya to the Greek Islands.",
+        "We reply to price and availability requests on the same day. Asking for information creates no obligation."
+      ]
+    },
+    "specs": {
+      "label": "Boat specifications",
+      "items": [
+        {
+          "label": "Length",
+          "value": "38.5 m"
+        },
+        {
+          "label": "Beam",
+          "value": "8.9 m"
+        },
+        {
+          "label": "Cabins",
+          "value": "5"
+        },
+        {
+          "label": "Guests",
+          "value": "10"
+        },
+        {
+          "label": "Engines",
+          "value": "2 × 600 HP"
+        },
+        {
+          "label": "Home port",
+          "value": "Bodrum"
+        }
+      ]
+    },
+    "brochure": {
+      "title": "Yacht brochure",
+      "items": [
+        {
+          "label": "Download the brochure",
+          "lang": "en",
+          "href": "/docs/cakiryildiz-promotion-en.pdf",
+          "file": "Cakiryildiz-Brochure-EN.pdf",
+          "meta": "PDF · 12 MB"
+        }
+      ]
+    },
+    "gallery": [
+      {
+        "image": "ob-salon",
+        "alt": "Spacious saloon with white sofas and a wooden ceiling"
+      },
+      {
+        "image": "ob-ana-kamara",
+        "alt": "Spacious master cabin with portholes and a central bed"
+      },
+      {
+        "image": "ob-yemek",
+        "alt": "Wooden dining table decorated with flowers"
+      },
+      {
+        "image": "ob-banyo",
+        "alt": "Bathroom with a glass shower and wooden cabinets"
+      }
+    ],
+    "features": {
+      "eyebrow": "The boat",
+      "title": "Boat features",
+      "groups": [
+        {
+          "title": "Accommodation",
+          "items": [
+            "5 cabins: one master, one double and three triples",
+            "Accommodation for up to 10 guests; the same capacity on Greek Islands routes",
+            "TV, music system and air conditioning in every cabin",
+            "Private bathroom with shower cabin, household-type toilet, towel sets and hairdryer",
+            "Saloon with bar, dining area, lounge corner, TV-DVD and music system",
+            "Air conditioning throughout the boat, without usage limits"
+          ]
+        },
+        {
+          "title": "Deck",
+          "items": [
+            "Teak deck",
+            "Outdoor dining table and seating on the aft deck",
+            "Lounge area and sunbathing cushions on the foredeck",
+            "Music system, swimming ladder and shower"
+          ]
+        },
+        {
+          "title": "Galley",
+          "items": [
+            "Oven, refrigerator and deep freezer",
+            "Soft drink and wine coolers, ice maker",
+            "Coffee, filter coffee and espresso machines"
+          ]
+        },
+        {
+          "title": "Sea & fun",
+          "items": [
+            "115 HP tender to accompany water sports",
+            "Kayak, water skis, ringo and SUP",
+            "Fishing gear; mask, fins and snorkel",
+            "Backgammon, okey and playing cards"
+          ]
+        }
+      ],
+      "techTitle": "General equipment & technical",
+      "tech": [
+        {
+          "label": "Class",
+          "value": "Ultra-luxury gulet"
+        },
+        {
+          "label": "Generators",
+          "value": "2 × 69 kW + 38 kW"
+        },
+        {
+          "label": "Air conditioning",
+          "value": "Throughout the boat"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Internet in Turkish waters, satellite antenna"
+        },
+        {
+          "label": "Water",
+          "value": "Water purification and hot water system"
+        },
+        {
+          "label": "Wastewater",
+          "value": "Continuously running biological sewage treatment system"
+        },
+        {
+          "label": "Safety",
+          "value": "Life jackets, fire extinguishers"
+        },
+        {
+          "label": "Navigation",
+          "value": "Sails and navigation equipment"
+        }
+      ]
+    },
+    "charter": {
+      "id": "charter",
+      "eyebrow": "Charter information",
+      "title": "Clear, no surprises.",
+      "includedTitle": "Included in the price",
+      "included": [
+        "Costs and departure procedures at the port of departure",
+        "Cruising permit and agency fees",
+        "Mooring fees",
+        "Crew service",
+        "Water used on board",
+        "Diesel and petrol fuel",
+        "Bed linen and bath towels",
+        "Use of all equipment on board",
+        "Boat insurance"
+      ],
+      "excludedTitle": "Not included",
+      "excluded": [
+        "VAT",
+        "Provisions (food and drinks)",
+        "Fuel for the tender used for water sports",
+        "Transfers between the airport and the boat",
+        "Customs exit and entry costs if crossing to the Greek Islands",
+        "Transit log fee for foreign waters",
+        "Port taxes and mooring fees in foreign waters",
+        "Entrance fees to ancient sites along the route and optional land excursions"
+      ],
+      "insuranceNote": "We recommend that you take out travel insurance for yourself.",
+      "durationTitle": "Charter periods",
+      "duration": "In peak season the boat is chartered weekly: embarkation is on Saturday and disembarkation the following Saturday morning. Shorter or different durations can be discussed in May and October. Exact embarkation and disembarkation times are set out in the contract.",
+      "cancelTitle": "Cancellation terms",
+      "cancelIntro": "The deduction depends on how long before the embarkation date the cancellation is made:",
+      "cancel": [
+        {
+          "when": "90 days or more before embarkation:",
+          "text": "20% of the total charter fee is deducted from the deposit paid; the remainder is refunded."
+        },
+        {
+          "when": "89–30 days before embarkation:",
+          "text": "40% of the total charter fee is deducted from the deposit paid; the remainder is refunded."
+        },
+        {
+          "when": "29 days or less before embarkation:",
+          "text": "No refund; the full charter fee is charged."
+        }
+      ],
+      "pricesLink": {
+        "label": "See 2027 prices",
+        "href": "/#prices"
+      }
+    },
+    "cta": {
+      "title": "Ask about availability and prices.",
+      "text": "We reply on the same day.",
+      "formCta": {
+        "label": "Request form",
+        "href": "/contact/"
+      }
+    }
+  },
+  "gallery": {
+    "id": "gallery",
+    "title": "Moments from Çakır Yıldız",
+    "label": "Photo gallery",
+    "prevLabel": "Previous photo",
+    "nextLabel": "Next photo",
+    "slideLabel": "{n} of {total}",
+    "_note": "Görseller scripts/build-images.mjs → GALLERY (gal-01…12) ve INTERIOR (gal-13…35) dizilerinden üretilir; galerideki sıra bu listedir.",
+    "items": [
+      {
+        "image": "gal-01",
+        "alt": "Gulet sailing on deep blue sea with both sails up, aerial view"
+      },
+      {
+        "image": "gal-02",
+        "alt": "Gulet anchored in a bay; cushions and awning on deck"
+      },
+      {
+        "image": "gal-03",
+        "alt": "Teak foredeck and open sea"
+      },
+      {
+        "image": "gal-04",
+        "alt": "White sunbathing cushions on deck"
+      },
+      {
+        "image": "gal-05",
+        "alt": "White-cushioned U-shaped sofa and wooden tables on the aft deck"
+      },
+      {
+        "image": "gal-06",
+        "alt": "The boat's wooden bow and net over calm water"
+      },
+      {
+        "image": "gal-07",
+        "alt": "Saloon with white sofas and a wooden ceiling"
+      },
+      {
+        "image": "gal-14",
+        "alt": "Overview of the saloon: white sofas, TV and dining table"
+      },
+      {
+        "image": "gal-15",
+        "alt": "White sofas and a wooden coffee table in the saloon, with a treadmill behind"
+      },
+      {
+        "image": "gal-16",
+        "alt": "Seating area and dining table side by side in the saloon"
+      },
+      {
+        "image": "gal-33",
+        "alt": "The saloon in evening light: dining table and sofas"
+      },
+      {
+        "image": "gal-34",
+        "alt": "Linen sofa, wooden coffee table and TV in the saloon"
+      },
+      {
+        "image": "gal-08",
+        "alt": "Service counter and dining table in the saloon"
+      },
+      {
+        "image": "gal-13",
+        "alt": "Wooden dining table with flowers and armchairs in the saloon"
+      },
+      {
+        "image": "gal-17",
+        "alt": "Wooden steps and a full-length mirror in the saloon"
+      },
+      {
+        "image": "gal-19",
+        "alt": "Wood-panelled passage leading down from the saloon"
+      },
+      {
+        "image": "gal-18",
+        "alt": "Stairs leading up to the saloon from a wood-panelled corridor"
+      },
+      {
+        "image": "gal-09",
+        "alt": "Master cabin with portholes and a central bed"
+      },
+      {
+        "image": "gal-10",
+        "alt": "Cabin with a TV and a double bed"
+      },
+      {
+        "image": "gal-35",
+        "alt": "Spacious cabin in evening light: bed and seating area"
+      },
+      {
+        "image": "gal-22",
+        "alt": "Bed, wardrobes and seating corner in a spacious cabin"
+      },
+      {
+        "image": "gal-20",
+        "alt": "Leather seating corner and wooden cabinets in a cabin"
+      },
+      {
+        "image": "gal-23",
+        "alt": "Wooden desk and leather stool by the window in a cabin"
+      },
+      {
+        "image": "gal-21",
+        "alt": "Curved wooden cabinet, door and full-length mirror in a cabin"
+      },
+      {
+        "image": "gal-24",
+        "alt": "Wood-panelled cabin with a double bed"
+      },
+      {
+        "image": "gal-26",
+        "alt": "Twin cabin with two single beds, a nightstand and a mirror between them"
+      },
+      {
+        "image": "gal-32",
+        "alt": "Cabin with a single bed"
+      },
+      {
+        "image": "gal-12",
+        "alt": "Bathroom with a glass shower and wooden cabinets"
+      },
+      {
+        "image": "gal-27",
+        "alt": "Wood-panelled bathroom with a bowl washbasin"
+      },
+      {
+        "image": "gal-25",
+        "alt": "White shower cubicle with a wooden door frame"
+      },
+      {
+        "image": "gal-28",
+        "alt": "Full-length galley with wooden cabinets"
+      },
+      {
+        "image": "gal-29",
+        "alt": "Sink, worktop and wooden cabinets in the galley"
+      },
+      {
+        "image": "gal-30",
+        "alt": "Galley worktop and portholes"
+      },
+      {
+        "image": "gal-31",
+        "alt": "Seating corner with red cushions and a berth above"
+      },
+      {
+        "image": "gal-11",
+        "alt": "Wooden helm and navigation controls"
+      }
+    ]
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Contact · Çakır Yıldız",
+      "description": "Contact Çakır Yıldız: phone, WhatsApp, email and request form. We reply to price and availability requests on the same day."
+    },
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Get in touch.",
+      "lead": "We reply to price and availability requests on the same day. Asking for information creates no obligation.",
+      "image": "hero-3",
+      "alt": "Gulet sailing with its tender under an orange sunset sky"
+    }
+  },
+  "galleryPage": {
+    "meta": {
+      "title": "Gallery · Çakır Yıldız",
+      "description": "Photos of the gulet Çakır Yıldız: deck, saloon, cabins and sailing."
+    },
+    "hero": {
+      "eyebrow": "Gallery",
+      "title": "Moments from Çakır Yıldız",
+      "lead": "From the deck to the saloon, from the cabins to the helm: the boat in photos.",
+      "image": "hero-2",
+      "alt": "Gulet anchored in deep blue sea, a tender drawing a foamy arc around it, aerial view"
+    }
+  },
+  "privacy": {
+    "title": "Personal Data Protection Notice",
+    "closeLabel": "Close",
+    "_note": "KVKK metninin İngilizce çevirisi (kaynak: content.tr.json → privacy).",
+    "intro": "As APOLLON TURİZM SANAYİ ve TİCARET A.Ş. (“Çakır Yıldız”), we would like to inform you in our capacity as data controller under the Turkish Personal Data Protection Law No. 6698 (KVKK).",
+    "sections": [
+      {
+        "title": "Data processed",
+        "text": "Your name, phone number, email address, preferred date, number of guests and any information you share in your message."
+      },
+      {
+        "title": "Purpose",
+        "text": "To answer your booking and information requests, provide price and availability information, and contact you."
+      },
+      {
+        "title": "Legal basis",
+        "text": "Processing is necessary for entering into a contract, and your explicit consent."
+      },
+      {
+        "title": "Transfer",
+        "text": "Your data may be shared with our service providers (e.g. email and hosting providers) only to the extent necessary to answer your request; it is not transferred to any other third parties."
+      },
+      {
+        "title": "Retention",
+        "text": "Your data is kept for the legally required periods after your request is concluded and is then deleted."
+      },
+      {
+        "title": "Your rights",
+        "text": "To exercise your rights under Article 11 of the KVKK, you can contact us at info@cakiryildiz.com.tr."
+      }
+    ]
+  }
+}

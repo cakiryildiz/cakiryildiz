@@ -1,0 +1,101 @@
+/* =========================================================
+   Tasarım token'ları — yeni müşteri için yalnızca bu dosya
+   ve src/content/content.<dil>.json değiştirilir.
+   ========================================================= */
+:root {
+  /* ---- Marka paleti ---- */
+  --lacivert: #0B1F33;
+  --gece: #06121F;
+  --kopuk: #F6F3EE;
+  --kum: #E9E1D3;
+  --bakir: #B8865B;
+  --turkuaz: #2FA4A9;
+
+  /* Türetilmiş tonlar (AA kontrast için) */
+  --bakir-koyu: #7A5230;      /* açık zeminde bakır metin: kopuk 6.0:1, kum 5.3:1 */
+  --bakir-acik: #D4A77C;      /* koyu zeminde vurgu */
+  --altin: #E2BC6E;           /* koyu zeminde altın rakamlar (logo tonu), lacivert üzerinde ~9:1 */
+  --turkuaz-acik: #7FD3D5;
+  --lacivert-80: rgb(11 31 51 / 0.8);
+  --lacivert-60: rgb(11 31 51 / 0.6);
+  --kopuk-72: rgb(246 243 238 / 0.72);
+  --kopuk-20: rgb(246 243 238 / 0.2);
+  --kopuk-12: rgb(246 243 238 / 0.12);
+  --cizgi-acik: rgb(11 31 51 / 0.14);
+  --hata: #B3261E;
+  --hata-acik: #FFB4AB;
+  --basari: #2FA4A9;
+
+  /* ---- Anlamsal renkler ---- */
+  --c-bg: var(--kopuk);
+  --c-text: var(--lacivert);
+  --c-text-muted: #3D4F61;    /* kopuk üzerinde 8:1 */
+  --c-accent: var(--bakir-koyu);
+  --c-focus: var(--turkuaz);
+  --c-header-solid: var(--lacivert);
+
+  /* ---- Yazı aileleri ---- */
+  /* Tek aile: Plus Jakarta Sans — Türkçe/İngilizce, düzgün rakamlar ve € için. */
+  --font-body: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: var(--font-body);
+  --font-mono: var(--font-body);   /* küçük büyük harf etiketler (eyebrow, mono-label) */
+  --fw-display: 400;               /* başlık ağırlığı */
+
+  /* ---- Yazı ölçeği (akışkan, 390 → 1440) ---- */
+  --fs-mono: 0.75rem;
+  --fs-small: clamp(0.8125rem, 0.78rem + 0.12vw, 0.875rem);
+  --fs-body: clamp(1rem, 0.96rem + 0.18vw, 1.125rem);
+  --fs-lead: clamp(1.125rem, 1.03rem + 0.4vw, 1.375rem);
+  --fs-h3: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
+  --fs-h2: clamp(2.25rem, 1.6rem + 2.6vw, 4.25rem);
+  --fs-display: clamp(2.5rem, 1.55rem + 4.1vw, 5.5rem);
+  --fs-manifesto: clamp(1.75rem, 1.2rem + 2.3vw, 3.5rem);
+
+  --lh-tight: 1.04;
+  --lh-snug: 1.2;
+  --lh-body: 1.65;
+  --tracking-mono: 0.14em;
+  --tracking-display: -0.02em;
+
+  /* ---- Boşluklar ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+  --gutter: clamp(1rem, 0.4rem + 2.6vw, 3rem);
+  --section-y: clamp(5rem, 3rem + 8vw, 11rem);
+  --container: 82rem;
+  --container-narrow: 52rem;
+  --header-h: clamp(4rem, 3.6rem + 1vw, 5rem);
+
+  /* ---- Şekil ---- */
+  --radius-s: 4px;
+  --radius-m: 10px;
+  --radius-l: 18px;
+  --radius-pill: 999px;
+  --shadow-card: 0 24px 60px -24px rgb(6 18 31 / 0.45);
+
+  /* ---- Hareket ---- */
+  --ease-expo: cubic-bezier(0.87, 0, 0.13, 1);       /* expo.inOut */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-soft: cubic-bezier(0.4, 0, 0.2, 1);
+  --dur-fast: 200ms;
+  --dur-base: 450ms;
+  --dur-slow: 900ms;
+  --dur-hero-curtain: 900ms;
+  --dur-daynight: 1200ms;
+
+  /* ---- Katmanlar ---- */
+  --z-base: 1;
+  --z-overlay: 10;
+  --z-fab: 40;
+  --z-header: 50;
+  --z-menu: 60;
+  --z-skip: 100;
+}
